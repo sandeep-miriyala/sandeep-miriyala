@@ -1,4 +1,4 @@
-[## Hi, I'm Sandeep Miriyala
+ Hi, I'm Sandeep Miriyala
 
 Full-stack engineer and Technical Lead. I build .NET systems that run in production, and AI agents that work safely with them.
 
