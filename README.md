@@ -1,4 +1,4 @@
-## Hi, I'm Sandeep Miriyala
+[## Hi, I'm Sandeep Miriyala
 
 Full-stack engineer and Technical Lead. I build .NET systems that run in production, and AI agents that work safely with them.
 
@@ -38,3 +38,4 @@ Contributor on the [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeepmi
 **Reach me:** [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala)
 
 <sub>Everything here is built in my personal time, on my own equipment, and is not connected to my employer or its clients.</sub>
+](https://github.com/sandeep-miriyala/sandeep-miriyala/blob/main/README.md)
