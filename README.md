@@ -1,144 +1,92 @@
-Sandeep Miriyala 👋
+<div align="center">
 
-Full-Stack Engineer | Technical Lead | Agentic AI Builder
+# Sandeep Miriyala 👋
 
-13+ years of engineering experience. Building enterprise software, open-source tools and practical AI products.
+### Full-Stack Engineer · Technical Lead · Agentic AI Builder
 
-I started my career building PHP applications, moved into the .NET ecosystem, and today I'm exploring how AI agents can make software more useful, accessible and intelligent.
+I build practical software that brings together **AI, accessibility, and Indian languages**.<br>
+With 13+ years in engineering, I turn real-world problems into working products.
 
-I enjoy solving real problems, experimenting with new technologies and turning ideas into working products.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepmiriyala)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-2F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala?tab=repositories)
 
-My approach: Learn by doing. Build with purpose. Share openly.
-
----
-
-👨‍💻 About Me
-
-- 13+ years building enterprise applications across Banking, Healthcare, Telecom, Insurance and Shipping.
-- Technical Lead since 2021.
-- Experienced in .NET Core, Web API, API architecture and distributed systems.
-- Hands-on with React, Next.js, Python and PostgreSQL.
-- Working on Agentic AI, RAG, MCP and LLM-powered applications.
-- Generative AI certification from IIT Patna (2026).
-- Passionate about WCAG accessibility and Indic language technology.
+</div>
 
 ---
 
-🚀 Projects I'm Building
+## 👨‍💻 About me
 
-1. YuktAI — Agentic AI & Accessibility Toolkit
-
-""GitHub" (https://img.shields.io/badge/GitHub-YuktAI-0969DA?style=flat-square&logo=github)" (https://github.com/sandeep-miriyala/yuktai) ""npm" (https://img.shields.io/npm/v/@yuktishaalaa/yuktai?style=flat-square&logo=npm)" (https://www.npmjs.com/package/@yuktishaalaa/yuktai)
-
-An open-source toolkit for accessible, AI-powered web applications.
-
-- WebMCP tools for AI agents.
-- Agentic data grids.
-- Browser-based RAG.
-- Automated WCAG 2.2 improvements.
-- React, Next.js and HTML support.
-
-2. Ratnalabala — Telugu Learning Platform
-
-""Live" (https://img.shields.io/badge/Live-Visit%20Website-0F766E?style=flat-square)" (https://ratnalabala.vercel.app)
-
-A free Telugu learning platform built for families.
-
-- 29 learning modules.
-- Kids' games with levels.
-- Telugu numbers, books and essays.
-- Text-to-speech and read-aloud experiences.
-- Reader submissions with human approval.
-- Android application and MCP integration.
-
-3. AksharaTantra — Privacy-First OCR
-
-""Live" (https://img.shields.io/badge/Live-Open%20App-0F766E?style=flat-square)" (https://aksharatantra.miriyala.in)
-
-Offline OCR and text-to-speech supporting 34+ languages, with processing directly in the browser.
-
-4. Repo Sentinel — Repository Monitoring
-
-""GitHub" (https://img.shields.io/badge/GitHub-Repo%20Sentinel-0969DA?style=flat-square&logo=github)" (https://github.com/sandeep-miriyala/repo-sentinel)
-
-A 24/7 GitHub repository and website monitoring tool with automated checks, AI summaries and an encrypted dashboard.
-
-5. AI Job Finder — Personal AI Job Search Agent
-
-""GitHub Stars" (https://img.shields.io/github/stars/sandeep-miriyala/job-finder?style=social)" (https://github.com/sandeep-miriyala/job-finder/stargazers)
-""GitHub Forks" (https://img.shields.io/github/forks/sandeep-miriyala/job-finder?style=social)" (https://github.com/sandeep-miriyala/job-finder/forks)
-""Live Dashboard" (https://img.shields.io/badge/Live-Dashboard-0F766E?style=flat-square)" (https://sandeep-miriyala.github.io/job-finder/)
-
-I built this because searching multiple job portals every day and manually tracking applications takes too much time.
-
-Features:
-
-- Searches multiple job platforms and remote opportunities.
-- Automated searches four times daily using GitHub Actions.
-- AI-powered job matching with a 0–100 score.
-- Identifies missing skills.
-- Generates tailored cover letters and application emails.
-- Tracks Applied, Interview and Offer statuses.
-- Mobile-friendly Progressive Web App.
-
-Technology: Rust · Groq AI · GitHub Actions
-
-Cost: Free to self-host using free-tier services, subject to usage limits.
-
-More Indic Language Projects
-
-- "Aksharadhara" (https://sandeep-miriyala.github.io/Aksharadhara/)
-- "AksharaChitra" (https://aksharachitra.netlify.app/)
+- 13+ years building enterprise software across banking, healthcare, telecom, insurance, and shipping
+- Technical Lead since 2021, experienced in .NET, API architecture, and distributed systems
+- Hands-on with React, Next.js, Python, and PostgreSQL
+- Exploring agentic AI, RAG, MCP, forward-deployed engineering, and privacy-first AI
+- Generative AI certification from IIT Patna (2026)
+- Passionate about WCAG accessibility and Telugu and Indic language technology
 
 ---
 
-🛠️ Technology Stack
+## 🚀 Featured project: AI Job Finder
 
-Area| Technologies
-Backend| C#, .NET Core, ASP.NET Web API, EF Core
-Frontend| React, Next.js, TypeScript, JavaScript
-AI Engineering| RAG, LangGraph, LangChain, MCP, WebMCP, Groq
-Databases| SQL Server, PostgreSQL, Neon, Redis, pgvector
-DevOps| Azure DevOps, GitHub Actions, CI/CD, GitOps
-Testing| xUnit, TDD, Playwright, axe
-Accessibility| WCAG 2.1/2.2 AA
+**A personal AI agent that finds relevant roles and helps manage applications.**
 
----
+It searches job platforms and hiring posts four times a day, scores roles against your skills, identifies gaps, drafts tailored cover letters, and tracks applications in an installable dashboard.
 
-📊 GitHub Statistics
+**Rust · Groq AI · GitHub Actions · Progressive Web App**
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=sandeep-miriyala&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep-miriyala&layout=compact&theme=transparent&hide_border=true)
-
-"GitHub Streak" (https://streak-stats.demolab.com?user=sandeep-miriyala&theme=transparent&hide_border=true)
-
-"Explore all my repositories" (https://github.com/sandeep-miriyala?tab=repositories)
+[![View the project](https://img.shields.io/badge/Explore%20the%20project-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeep-miriyala/job-finder)
+[![Live dashboard](https://img.shields.io/badge/Open%20live%20dashboard-0F766E?style=flat-square)](https://sandeep-miriyala.github.io/job-finder/)
+[![Stars](https://img.shields.io/github/stars/sandeep-miriyala/job-finder?style=flat-square&label=stars)](https://github.com/sandeep-miriyala/job-finder/stargazers)
+[![Forks](https://img.shields.io/github/forks/sandeep-miriyala/job-finder?style=flat-square&label=forks)](https://github.com/sandeep-miriyala/job-finder/forks)
 
 ---
 
-🌱 What I'm Exploring
+## 🧩 More projects
 
-- Agentic AI and Forward Deployed Engineering.
-- AI agents interacting with real-world applications.
-- Privacy-first AI and browser-based inference.
-- Websites designed for both humans and AI agents.
-- Telugu and Indic language intelligence.
-- Accessible software engineering.
+| Project | What it does |
+| --- | --- |
+| [**YuktAI**](https://github.com/sandeep-miriyala/yuktai) | Open-source tools for accessible web apps, agentic interfaces, and AI that works with your own data |
+| [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free browser-based AI tools for Indian languages, including OCR, speech, and document analysis |
+| [**Aksharadhara**](https://github.com/sandeep-miriyala/Aksharadhara) | Privacy-first OCR for Telugu, Sanskrit, Hindi, and English, with Vedic text support |
+| [**AksharaChitra**](https://github.com/sandeep-miriyala/AksharaChitra) | Offline poster maker for Indian languages, with on-device OCR |
+| [**Ratnalabala**](https://github.com/sandeep-miriyala/Ratnalabala) | Telugu learning and literature platform for families |
+| [**Repo Sentinel**](https://github.com/sandeep-miriyala/repo-sentinel) | GitHub repository and website monitoring with automated checks and summaries |
+| [**Sri Ramakoti**](https://github.com/sandeep-miriyala/SRIRAMAKOTI) | Accessible, offline-friendly app for writing and storing Sri Rama Nama entries |
 
-I'm also a contributor to "XERJ Corpus Hub" (https://hub.xerj.org/contributors/sandeepmiriyala03).
+[All repositories](https://github.com/sandeep-miriyala?tab=repositories) · [Forks](https://github.com/sandeep-miriyala?tab=repositories&type=fork)
 
----
-
-🤝 Let's Connect
-
-I'm interested in engineering opportunities involving .NET architecture, Full-Stack Development, AI Engineering and Agentic AI.
-
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0969DA?style=flat-square&logo=linkedin)" (https://www.linkedin.com/in/sandeepmiriyala)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-24292F?style=flat-square&logo=github)" (https://github.com/sandeep-miriyala)
+I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeepmiriyala03).
 
 ---
 
-Build something useful. Share what you learn. Keep improving.
+## 🛠️ Technologies
 
-<sub>All projects featured here are independently developed in my personal time, using my own equipment, and are not connected to my employer or its clients.</sub>
+**Backend:** C# · .NET · ASP.NET Web API · Python · Rust<br>
+**Frontend:** React · Next.js · TypeScript · JavaScript<br>
+**AI:** RAG · LangGraph · LangChain · MCP · WebMCP · Groq<br>
+**Data:** SQL Server · PostgreSQL · Redis · pgvector<br>
+**Engineering:** Azure DevOps · GitHub Actions · CI/CD · xUnit · Playwright · WCAG 2.2
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=sandeep-miriyala&hide_border=true&theme=github-dark-blue)](https://github.com/sandeep-miriyala)
+
+</div>
+
+---
+
+## 🤝 Let’s connect
+
+I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
+
+<div align="center">
+
+*Build something useful. Share what you learn. Keep improving.*
+
+<sub>Featured projects are independently developed in my personal time and are not connected to my employer or its clients.</sub>
+
+</div>
