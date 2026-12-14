@@ -107,6 +107,22 @@ A web platform focused on Indic script processing, orthographic tools, and acces
 
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
+
+**1,685** commits · **1,713** total contributions across active years · [View Live Portfolio](https://sites.google.com/view/sandeepmiriyala)
+
+<details>
+<summary><b>📅 View year-by-year breakdown</b></summary>
+<br>
+
+| Year | Commits | Pull requests | Issues | All contributions |
+| :--- | ---: | ---: | ---: | ---: |
+| **2026** | 985 | 6 | 0 | 1,004 |
+| **2025** | 698 | 0 | 0 | 704 |
+| **2017** | 0 | 0 | 0 | 1 |
+| **2014** | 2 | 0 | 0 | 3 |
+| **2013** | 0 | 0 | 0 | 1 |
+
+</details>
 <!--STATS:END-->
 
 ---
