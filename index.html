@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandeep Miriyala, full-stack engineer</title>
+<meta name="description" content="Sandeep Miriyala builds software that brings together AI, accessibility and Indian languages.">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&family=Anek+Telugu:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f8fc;--ink:#17143a;--muted:#55527a;--accent:#3b2e8c;--gold:#f2a900;--line:#d9d9ea}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#100e28;--ink:#f1f0ff;--muted:#b5b2da;--accent:#bdb4ff;--line:#302c5c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Anek Latin",system-ui,sans-serif}
+.wrap{width:min(68rem,100% - 2.5rem);margin:auto}
+a{color:var(--accent);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem;padding:1.25rem 0}
+header{padding:4rem 0 5rem;border-bottom:8px solid var(--gold)}
+h1{font-size:clamp(3rem,11vw,8rem);line-height:1.15;margin:0;font-weight:800;min-height:2.3em}
+h1:lang(te),h1 [lang=te]{font-family:"Anek Telugu",sans-serif}
+h2{font-size:2.25rem;line-height:1.2;margin:0 0 1.5rem}
+h3{margin:0 0 .25rem;font-size:1.5rem}
+p{max-width:40rem}
+.lead{font-size:1.5rem;color:var(--muted)}
+.btn{display:inline-block;padding:.7rem 1.3rem;border:2px solid var(--accent);border-radius:.4rem;font-weight:600;text-decoration:none;margin:0 .75rem .75rem 0;background:none;color:var(--accent);font-family:inherit;font-size:1rem;cursor:pointer}
+.primary{background:var(--accent);color:var(--bg)}
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+.feature{background:#17143a;color:#f1f0ff;border-radius:1rem;padding:clamp(1.5rem,5vw,3rem)}
+.feature a{color:#ffd166}
+.two{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.bar{display:grid;grid-template-columns:3.5rem 1fr 4rem;gap:1rem;align-items:center;margin:.6rem 0}
+.bar i{display:block;height:1.4rem;background:var(--gold);border-radius:.25rem;min-width:3px}
+dt{font-weight:600}dd{margin:0 0 1rem;color:var(--muted)}
+footer{padding:2.5rem 0;color:var(--muted);font-size:1rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav aria-label="Main"><a href="#work">Work</a><a href="#activity">Activity</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<h1 id="name">Sandeep Miriyala</h1>
+<p class="lead">I build software that brings AI, accessibility and Indian languages together. 13+ years in engineering, Technical Lead since 2021.</p>
+<a class="btn primary" href="#work">See my work</a>
+<button class="btn" id="swap" type="button" aria-pressed="false">Show my name in Telugu</button>
+</header>
+<main id="main">
+<section id="work">
+<h2>Work</h2>
+<article class="feature">
+<h3>AI Job Finder</h3>
+<p>A personal AI agent that searches job platforms four times a day, scores roles against your skills, drafts cover letters and tracks applications. Built with Rust, Groq and GitHub Actions.</p>
+<p><a href="https://sandeep-miriyala.github.io/job-finder/">Open the live dashboard</a></p>
+<a href="https://github.com/sandeep-miriyala/job-finder">Read the code</a>
+</article>
+<div class="two" style="margin-top:2.5rem">
+<article><h3><a href="https://github.com/sandeep-miriyala/yuktai">YuktAI</a></h3><p>Open-source tools for accessible web apps, agentic interfaces and AI that works with your own data.</p></article>
+<article><h3><a href="https://github.com/sandeep-miriyala/AIHACK">AIHACK</a></h3><p>Free browser-based AI tools for Indian languages, including OCR, speech and document analysis.</p></article>
+</div>
+</section>
+<section id="activity">
+<h2>Commits by year</h2>
+<div id="chart"><p>See my <a href="https://github.com/sandeep-miriyala">activity on GitHub</a>.</p></div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<dl class="two">
+<div><dt>Front end</dt><dd>React, Next.js, TypeScript, JavaScript, WCAG 2.2</dd><dt>Back end</dt><dd>C#, .NET, ASP.NET Web API, Python, Rust</dd></div>
+<div><dt>AI</dt><dd>RAG, LangGraph, LangChain, MCP, WebMCP</dd><dt>Data and delivery</dt><dd>SQL Server, PostgreSQL, Redis, Azure DevOps, GitHub Actions</dd></div>
+</dl>
+</section>
+<section id="contact">
+<h2>Let’s talk</h2>
+<p>I’m open to roles in .NET architecture, full-stack development and AI engineering.</p>
+<a class="btn primary" href="https://www.linkedin.com/in/sandeep-miriyala/">Message me on LinkedIn</a>
+<a class="btn" href="https://github.com/sandeep-miriyala">Follow on GitHub</a>
+</section>
+</main>
+<footer>These projects are built in my personal time and are not connected to my employer or its clients.</footer>
+</div>
+<script>
+const h = document.getElementById('name'), b = document.getElementById('swap');
+b.addEventListener('click', () => {
+  const te = b.getAttribute('aria-pressed') !== 'true';
+  h.textContent = te ? 'సందీప్ మిరియాల' : 'Sandeep Miriyala';
+  h.lang = te ? 'te' : 'en';
+  b.setAttribute('aria-pressed', te);
+  b.textContent = te ? 'Show my name in English' : 'Show my name in Telugu';
+});
+fetch('stats.json').then(r => r.ok ? r.json() : Promise.reject()).then(s => {
+  const peak = Math.max(1, ...s.years.map(y => y.commits));
+  const total = s.years.reduce((a, y) => a + y.commits, 0);
+  document.getElementById('chart').innerHTML =
+    `<p>${total.toLocaleString()} commits. On GitHub since ${+s.since}. Updated ${s.updated}.</p>` +
+    s.years.map(y => `<div class="bar"><span>${+y.year}</span><span><i style="width:${100 * y.commits / peak}%"></i></span><span>${+y.commits}</span></div>`).join('');
+}).catch(() => {});
+</script>
+</body>
+</html>

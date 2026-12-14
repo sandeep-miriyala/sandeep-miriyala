@@ -7,6 +7,7 @@
 I build practical software that brings together **AI, accessibility, and Indian languages**.<br>
 With 13+ years in engineering, I turn real-world problems into working products.
 
+[![Website](https://img.shields.io/badge/Visit-My%20website-3B2E8C?style=for-the-badge)](https://sandeep-miriyala.github.io/sandeep-miriyala/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepmiriyala)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala)
 [![Repositories](https://img.shields.io/badge/Explore-Repositories-2F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala?tab=repositories)
@@ -65,29 +66,7 @@ I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeep
 ## 📊 GitHub activity
 
 <!--STATS:START-->
-<p align="center"><img src="dashboard.svg" alt="GitHub activity dashboard" width="100%"></p>
-
-On GitHub since **27 February 2013** · **974** commits in 2026 · **1,674** commits in total
-
-| Year | Commits | Pull requests | Issues | All contributions |
-| --- | ---: | ---: | ---: | ---: |
-| 2026 | 974 | 6 | 0 | 992 |
-| 2025 | 698 | 0 | 0 | 704 |
-| 2024 | 0 | 0 | 0 | 0 |
-| 2023 | 0 | 0 | 0 | 0 |
-| 2022 | 0 | 0 | 0 | 0 |
-| 2021 | 0 | 0 | 0 | 0 |
-| 2020 | 0 | 0 | 0 | 0 |
-| 2019 | 0 | 0 | 0 | 0 |
-| 2018 | 0 | 0 | 0 | 0 |
-| 2017 | 0 | 0 | 0 | 0 |
-| 2016 | 0 | 0 | 0 | 0 |
-| 2015 | 0 | 0 | 0 | 0 |
-| 2014 | 2 | 0 | 0 | 3 |
-| 2013 | 0 | 0 | 0 | 1 |
-| **Total** | **1,674** | **6** | **0** | **1,700** |
-
-<sub>Updated 14 December 2026</sub>
+_Stats will appear after the first workflow run._
 <!--STATS:END-->
 
 ---
