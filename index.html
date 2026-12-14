@@ -3,98 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sandeep Miriyala, full-stack engineer</title>
-<meta name="description" content="Sandeep Miriyala builds software that brings together AI, accessibility and Indian languages.">
+<title>Sandeep Miriyala — Technical Lead & Full-Stack AI Engineer</title>
+<meta name="description" content="Sandeep Miriyala builds practical software bringing together Agentic AI, WCAG 2.2 accessibility, and Indian languages.">
+<meta property="og:title" content="Sandeep Miriyala — Technical Lead & Full-Stack AI Engineer">
+<meta property="og:description" content="Building accessible, local-first software across AI, .NET, Rust/WASM, and Indian languages.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&family=Anek+Telugu:wght@800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f7f8fc;--ink:#17143a;--muted:#55527a;--accent:#3b2e8c;--gold:#f2a900;--line:#d9d9ea}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#100e28;--ink:#f1f0ff;--muted:#b5b2da;--accent:#bdb4ff;--line:#302c5c}}
+:root{color-scheme:light;--bg:#f7f8fc;--surface:#ffffff;--ink:#17143a;--muted:#524f75;--accent:#3b2e8c;--gold:#f2a900;--line:#d9d9ea;--bar-bg:#e6e6f2}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#100e28;--surface:#17143a;--ink:#f1f0ff;--muted:#b5b2da;--accent:#bdb4ff;--line:#302c5c;--bar-bg:#231f52}}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Anek Latin",system-ui,sans-serif}
 .wrap{width:min(68rem,100% - 2.5rem);margin:auto}
-a{color:var(--accent);text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem}
+a{color:var(--accent);text-underline-offset:.22em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;z-index:10}.skip:focus{left:1rem;top:1rem;background:var(--bg);color:var(--ink);padding:.6rem 1rem;border:2px solid var(--gold);font-weight:600}
 nav{display:flex;flex-wrap:wrap;gap:1.5rem;padding:1.25rem 0}
-header{padding:4rem 0 5rem;border-bottom:8px solid var(--gold)}
-h1{font-size:clamp(3rem,11vw,8rem);line-height:1.15;margin:0;font-weight:800;min-height:2.3em}
-h1:lang(te),h1 [lang=te]{font-family:"Anek Telugu",sans-serif}
-h2{font-size:2.25rem;line-height:1.2;margin:0 0 1.5rem}
-h3{margin:0 0 .25rem;font-size:1.5rem}
-p{max-width:40rem}
-.lead{font-size:1.5rem;color:var(--muted)}
-.btn{display:inline-block;padding:.7rem 1.3rem;border:2px solid var(--accent);border-radius:.4rem;font-weight:600;text-decoration:none;margin:0 .75rem .75rem 0;background:none;color:var(--accent);font-family:inherit;font-size:1rem;cursor:pointer}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+header{padding:3.5rem 0 4.5rem;border-bottom:8px solid var(--gold)}
+h1{font-size:clamp(3rem,10.5vw,7.5rem);line-height:1.15;margin:0;font-weight:800;min-height:2.3em}
+h1:lang(te){font-family:"Anek Telugu",sans-serif}
+h2{font-size:2.15rem;line-height:1.2;margin:0 0 1.5rem}
+h3{margin:0 0 .4rem;font-size:1.45rem}
+p{max-width:44rem}
+.lead{font-size:clamp(1.25rem,2.5vw,1.5rem);color:var(--muted);margin:1rem 0 2rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;padding:.7rem 1.3rem;border:2px solid var(--accent);border-radius:.45rem;font-weight:600;text-decoration:none;background:transparent;color:var(--accent);font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .12s ease,opacity .12s ease}
+.btn:hover{opacity:.9;transform:translateY(-1px)}
 .primary{background:var(--accent);color:var(--bg)}
 section{padding:4rem 0;border-bottom:1px solid var(--line)}
-.feature{background:#17143a;color:#f1f0ff;border-radius:1rem;padding:clamp(1.5rem,5vw,3rem)}
+.feature{background:#17143a;color:#f1f0ff;border:1px solid #302c5c;border-radius:1rem;padding:clamp(1.5rem,4.5vw,2.75rem)}
+.feature p{color:#dcd9f8}
+.feature .tag{display:inline-block;font-size:.85rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#ffd166;margin-bottom:.5rem}
+.feature-links{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.25rem;font-weight:600}
 .feature a{color:#ffd166}
-.two{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
-.bar{display:grid;grid-template-columns:3.5rem 1fr 4rem;gap:1rem;align-items:center;margin:.6rem 0}
-.bar i{display:block;height:1.4rem;background:var(--gold);border-radius:.25rem;min-width:3px}
-dt{font-weight:600}dd{margin:0 0 1rem;color:var(--muted)}
-footer{padding:2.5rem 0;color:var(--muted);font-size:1rem}
+.grid{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));margin-top:2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1.5rem}
+.card p{margin:.5rem 0 1rem;color:var(--muted);font-size:1.05rem}
+.card-links{display:flex;flex-wrap:wrap;gap:1rem;font-size:.98rem;font-weight:600}
+.bar{display:grid;grid-template-columns:3.5rem 1fr 4.5rem;gap:1rem;align-items:center;margin:.65rem 0}
+.bar-year{font-weight:600;font-variant-numeric:tabular-nums}
+.bar-track{background:var(--bar-bg);border-radius:.3rem;height:1.45rem;overflow:hidden}
+.bar-fill{display:block;height:100%;background:var(--gold);border-radius:.3rem;min-width:4px;transition:width .4s ease}
+.bar-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:1rem}
+dt{font-weight:600;font-size:1.15rem}
+dd{margin:.2rem 0 1.35rem;color:var(--muted)}
+footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
-<nav aria-label="Main"><a href="#work">Work</a><a href="#activity">Activity</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main">
+  <a href="#work">Work</a>
+  <a href="#activity">Activity</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 <header>
-<h1 id="name">Sandeep Miriyala</h1>
-<p class="lead">I build software that brings AI, accessibility and Indian languages together. 13+ years in engineering, Technical Lead since 2021.</p>
-<a class="btn primary" href="#work">See my work</a>
-<button class="btn" id="swap" type="button" aria-pressed="false">Show my name in Telugu</button>
+  <h1 id="name" aria-live="polite">Sandeep Miriyala</h1>
+  <p class="lead">I build practical software bringing together Agentic AI, WCAG 2.2 accessibility, and Indian languages. 13+ years in engineering, Technical Lead since 2021.</p>
+  <div class="actions">
+    <a class="btn primary" href="#work">See my work</a>
+    <button class="btn" id="swap" type="button" aria-pressed="false">Show my name in Telugu</button>
+  </div>
 </header>
+
 <main id="main">
 <section id="work">
-<h2>Work</h2>
-<article class="feature">
-<h3>AI Job Finder</h3>
-<p>A personal AI agent that searches job platforms four times a day, scores roles against your skills, drafts cover letters and tracks applications. Built with Rust, Groq and GitHub Actions.</p>
-<p><a href="https://sandeep-miriyala.github.io/job-finder/">Open the live dashboard</a></p>
-<a href="https://github.com/sandeep-miriyala/job-finder">Read the code</a>
-</article>
-<div class="two" style="margin-top:2.5rem">
-<article><h3><a href="https://github.com/sandeep-miriyala/yuktai">YuktAI</a></h3><p>Open-source tools for accessible web apps, agentic interfaces and AI that works with your own data.</p></article>
-<article><h3><a href="https://github.com/sandeep-miriyala/AIHACK">AIHACK</a></h3><p>Free browser-based AI tools for Indian languages, including OCR, speech and document analysis.</p></article>
-</div>
+  <h2>Featured Work</h2>
+  <article class="feature">
+    <span class="tag">Flagship Ecosystem · Rust + WebAssembly + WebMCP</span>
+    <h3>YuktAI — Accessible, Local-First Web &amp; AI Toolkit</h3>
+    <p>An open-source toolkit for Next.js, React, and vanilla web apps featuring a Rust/WASM data grid that sorts 10 lakh (1M) rows in under a second, standalone WCAG 2.2 accessibility controls, and support across 22 Indian languages.</p>
+    <div class="feature-links">
+      <a href="https://sandeep-miriyala.github.io/yuktai/">Explore live docs &amp; demos</a>
+      <a href="https://github.com/sandeep-miriyala/yuktai">Read the code on GitHub</a>
+    </div>
+  </article>
+
+  <div class="grid">
+    <article class="card">
+      <h3>AI Job Finder</h3>
+      <p>Autonomous agent running 4x daily via GitHub Actions to score engineering roles with Groq AI, highlight skill gaps, draft cover letters, and track applications in a PWA.</p>
+      <div class="card-links">
+        <a href="https://sandeep-miriyala.github.io/job-finder/">Live dashboard</a>
+        <a href="https://github.com/sandeep-miriyala/job-finder">Source code</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>AksharaTantra</h3>
+      <p>Dedicated platform for Indian language computing, orthographic script utilities, and accessible digital tools designed for Indic languages on the web.</p>
+      <div class="card-links">
+        <a href="https://aksharatantra.miriyala.in/">Visit platform</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>AIHACK</h3>
+      <p>Free, privacy-first browser AI tools for Indian languages, featuring client-side OCR, speech utilities, and local document analysis.</p>
+      <div class="card-links">
+        <a href="https://github.com/sandeep-miriyala/AIHACK">Source code</a>
+      </div>
+    </article>
+  </div>
 </section>
+
 <section id="activity">
-<h2>Commits by year</h2>
-<div id="chart"><p>See my <a href="https://github.com/sandeep-miriyala">activity on GitHub</a>.</p></div>
+  <h2>Commits by year</h2>
+  <div id="chart"><p>See my <a href="https://github.com/sandeep-miriyala">activity on GitHub</a>.</p></div>
 </section>
+
 <section id="skills">
-<h2>Skills</h2>
-<dl class="two">
-<div><dt>Front end</dt><dd>React, Next.js, TypeScript, JavaScript, WCAG 2.2</dd><dt>Back end</dt><dd>C#, .NET, ASP.NET Web API, Python, Rust</dd></div>
-<div><dt>AI</dt><dd>RAG, LangGraph, LangChain, MCP, WebMCP</dd><dt>Data and delivery</dt><dd>SQL Server, PostgreSQL, Redis, Azure DevOps, GitHub Actions</dd></div>
-</dl>
+  <h2>Skills</h2>
+  <dl class="grid">
+    <div>
+      <dt>Front end &amp; Accessibility</dt>
+      <dd>React, Next.js, TypeScript, JavaScript, WebAssembly, PWA, WCAG 2.2</dd>
+      <dt>Back end &amp; Systems</dt>
+      <dd>C#, .NET, ASP.NET Web API, Python (FastAPI, Django, Flask), Rust</dd>
+    </div>
+    <div>
+      <dt>AI &amp; Agentic Workflows</dt>
+      <dd>RAG, LangGraph, LangChain, MCP, WebMCP, Chrome Built-in AI, Groq</dd>
+      <dt>Data &amp; Delivery</dt>
+      <dd>SQL Server, PostgreSQL, Redis, pgvector, Azure DevOps, GitHub Actions</dd>
+    </div>
+  </dl>
 </section>
+
 <section id="contact">
-<h2>Let’s talk</h2>
-<p>I’m open to roles in .NET architecture, full-stack development and AI engineering.</p>
-<a class="btn primary" href="https://www.linkedin.com/in/sandeep-miriyala/">Message me on LinkedIn</a>
-<a class="btn" href="https://github.com/sandeep-miriyala">Follow on GitHub</a>
+  <h2>Let’s talk</h2>
+  <p>I’m open to opportunities in .NET architecture, full-stack development, and AI engineering.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://www.linkedin.com/in/sandeepmiriyala">Message me on LinkedIn</a>
+    <a class="btn" href="https://github.com/sandeep-miriyala">Follow on GitHub</a>
+  </div>
 </section>
 </main>
-<footer>These projects are built in my personal time and are not connected to my employer or its clients.</footer>
+
+<footer>Featured projects are independently developed in my personal time and are not connected to my employer or its clients.</footer>
 </div>
+
 <script>
 const h = document.getElementById('name'), b = document.getElementById('swap');
 b.addEventListener('click', () => {
   const te = b.getAttribute('aria-pressed') !== 'true';
   h.textContent = te ? 'సందీప్ మిరియాల' : 'Sandeep Miriyala';
   h.lang = te ? 'te' : 'en';
-  b.setAttribute('aria-pressed', te);
+  b.setAttribute('aria-pressed', String(te));
   b.textContent = te ? 'Show my name in English' : 'Show my name in Telugu';
 });
-fetch('stats.json').then(r => r.ok ? r.json() : Promise.reject()).then(s => {
-  const peak = Math.max(1, ...s.years.map(y => y.commits));
-  const total = s.years.reduce((a, y) => a + y.commits, 0);
-  document.getElementById('chart').innerHTML =
-    `<p>${total.toLocaleString()} commits. On GitHub since ${+s.since}. Updated ${s.updated}.</p>` +
-    s.years.map(y => `<div class="bar"><span>${+y.year}</span><span><i style="width:${100 * y.commits / peak}%"></i></span><span>${+y.commits}</span></div>`).join('');
-}).catch(() => {});
+
+fetch('stats.json')
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(s => {
+    const chart = document.getElementById('chart');
+    const peak = Math.max(1, ...s.years.map(y => Number(y.commits) || 0));
+    const total = s.years.reduce((a, y) => a + (Number(y.commits) || 0), 0);
+
+    const summary = document.createElement('p');
+    summary.textContent = `${total.toLocaleString()} commits on GitHub since ${Number(s.since)}. Updated ${String(s.updated)}.`;
+    chart.replaceChildren(summary);
+
+    for (const y of s.years) {
+      const commits = Number(y.commits) || 0;
+      const row = document.createElement('div');
+      row.className = 'bar';
+      row.setAttribute('role', 'img');
+      row.setAttribute('aria-label', `${Number(y.year)}: ${commits.toLocaleString()} commits`);
+
+      const yr = document.createElement('span');
+      yr.className = 'bar-year';
+      yr.textContent = String(Number(y.year));
+
+      const track = document.createElement('span');
+      track.className = 'bar-track';
+
+      const fill = document.createElement('span');
+      fill.className = 'bar-fill';
+      fill.style.width = `${(100 * commits / peak).toFixed(1)}%`;
+      track.appendChild(fill);
+
+      const val = document.createElement('span');
+      val.className = 'bar-val';
+      val.textContent = commits.toLocaleString();
+
+      row.append(yr, track, val);
+      chart.appendChild(row);
+    }
+  })
+  .catch(() => {});
 </script>
 </body>
 </html>
