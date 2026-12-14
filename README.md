@@ -67,12 +67,12 @@ I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeep
 <!--STATS:START-->
 <p align="center"><img src="dashboard.svg" alt="GitHub activity dashboard" width="100%"></p>
 
-On GitHub since **27 February 2013** · **0** commits in 2026 · **0** commits in total
+On GitHub since **27 February 2013** · **972** commits in 2026 · **1,672** commits in total
 
 | Year | Commits | Pull requests | Issues | All contributions |
 | --- | ---: | ---: | ---: | ---: |
-| 2026 | 0 | 0 | 0 | 0 |
-| 2025 | 0 | 0 | 0 | 0 |
+| 2026 | 972 | 6 | 0 | 990 |
+| 2025 | 698 | 0 | 0 | 704 |
 | 2024 | 0 | 0 | 0 | 0 |
 | 2023 | 0 | 0 | 0 | 0 |
 | 2022 | 0 | 0 | 0 | 0 |
@@ -83,9 +83,9 @@ On GitHub since **27 February 2013** · **0** commits in 2026 · **0** commits i
 | 2017 | 0 | 0 | 0 | 0 |
 | 2016 | 0 | 0 | 0 | 0 |
 | 2015 | 0 | 0 | 0 | 0 |
-| 2014 | 0 | 0 | 0 | 0 |
-| 2013 | 0 | 0 | 0 | 0 |
-| **Total** | **0** | **0** | **0** | **0** |
+| 2014 | 2 | 0 | 0 | 3 |
+| 2013 | 0 | 0 | 0 | 1 |
+| **Total** | **1,672** | **6** | **0** | **1,698** |
 
 <sub>Updated 14 December 2026</sub>
 <!--STATS:END-->
