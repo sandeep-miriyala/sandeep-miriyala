@@ -96,12 +96,13 @@ Searches job platforms and hiring posts four times a day, scores roles against y
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
 
-**1676** commits in total
+**1678** commits in total
 
 | Year | Commits | Pull requests | Issues | All contributions |
 | --- | ---: | ---: | ---: | ---: |
-| 2026 | 976 | 6 | 0 | 994 |
+| 2026 | 978 | 6 | 0 | 997 |
 | 2025 | 698 | 0 | 0 | 704 |
+| 2017 | 0 | 0 | 0 | 1 |
 | 2014 | 2 | 0 | 0 | 3 |
 | 2013 | 0 | 0 | 0 | 1 |
 <!--STATS:END-->
