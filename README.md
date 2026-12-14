@@ -47,13 +47,6 @@ It searches job platforms and hiring posts four times a day, scores roles agains
 | --- | --- |
 | [**YuktAI**](https://github.com/sandeep-miriyala/yuktai) | Open-source tools for accessible web apps, agentic interfaces, and AI that works with your own data |
 | [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free browser-based AI tools for Indian languages, including OCR, speech, and document analysis |
-| [**Aksharadhara**](https://github.com/sandeep-miriyala/Aksharadhara) | Privacy-first OCR for Telugu, Sanskrit, Hindi, and English, with Vedic text support |
-| [**AksharaChitra**](https://github.com/sandeep-miriyala/AksharaChitra) | Offline poster maker for Indian languages, with on-device OCR |
-| [**Ratnalabala**](https://github.com/sandeep-miriyala/Ratnalabala) | Telugu learning and literature platform for families |
-| [**Repo Sentinel**](https://github.com/sandeep-miriyala/repo-sentinel) | GitHub repository and website monitoring with automated checks and summaries |
-| [**Sri Ramakoti**](https://github.com/sandeep-miriyala/SRIRAMAKOTI) | Accessible, offline-friendly app for writing and storing Sri Rama Nama entries |
-
-[All repositories](https://github.com/sandeep-miriyala?tab=repositories) · [Forks](https://github.com/sandeep-miriyala?tab=repositories&type=fork)
 
 I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeepmiriyala03).
 
@@ -71,7 +64,7 @@ I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeep
 
 ## 🤝 Let’s connect
 
-I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
+I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeep-miriyala).
 
 <div align="center">
 
