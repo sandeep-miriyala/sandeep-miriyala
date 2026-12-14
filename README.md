@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sandeep Miriyala 
+# Sandeep Miriyala 👋
 
 ### Full-Stack Engineer · Technical Lead · Agentic AI Builder
 
@@ -62,9 +62,17 @@ I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeep
 
 ---
 
+## 📊 GitHub activity
+
+<!--STATS:START-->
+_Stats will appear after the first workflow run._
+<!--STATS:END-->
+
+---
+
 ## 🤝 Let’s connect
 
-I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeep-miriyala).
+I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
 
 <div align="center">
 
