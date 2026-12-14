@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sandeep Miriyala 👋
+# Sandeep Miriyala 
 
 ### Full-Stack Engineer · Technical Lead · Agentic AI Builder
 
