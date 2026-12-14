@@ -98,4 +98,27 @@ A web platform focused on Indic script processing, orthographic tools, and acces
 | :--- | :--- |
 | **Backend & Systems** | `C#` · `.NET` · `ASP.NET Web API` · `Python` (FastAPI, Django, Flask) · `Rust` |
 | **Frontend & Web** | `React` · `Next.js` · `TypeScript` · `JavaScript` · `WebAssembly` · `PWA` |
-| **AI & Agentic Workflows** | `RAG` · `LangGraph` · `LangChain` · `MCP` · `WebMCP` · `Chrome Built-in
+| **AI & Agentic Workflows** | `RAG` · `LangGraph` · `LangChain` · `MCP` · `WebMCP` · `Chrome Built-in AI` · `Groq` |
+| **Data & DevOps** | `SQL Server` · `PostgreSQL` · `Redis` · `pgvector` · `Azure DevOps` · `GitHub Actions` · `WCAG 2.2` |
+
+---
+
+## 📊 GitHub Activity
+
+<!--STATS:START-->
+<img src="dashboard.svg" alt="Commits per year" width="100%">
+<!--STATS:END-->
+
+---
+
+## 🤝 Let’s Connect
+
+I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
+
+<div align="center">
+
+*Build something useful. Share what you learn. Keep improving.*
+
+<sub>Featured projects are independently developed in my personal time and are not connected to my employer or its clients.</sub>
+
+</div>

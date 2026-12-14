@@ -4,6 +4,7 @@ use std::{env, error::Error, fs};
 use ureq::Agent;
 
 const USER: &str = "sandeep-miriyala";
+const SITE_URL: &str = "https://sites.google.com/view/sandeepmiriyala";
 const START: &str = "<!--STATS:START-->";
 const END: &str = "<!--STATS:END-->";
 
@@ -83,16 +84,13 @@ fn svg(rows: &[Year]) -> String {
     s + "\n</svg>\n"
 }
 
-fn readme(old: &str, rows: &[Year]) -> Result<String, Box<dyn Error>> {
-    let (head, rest) = old.split_once(START).ok_or("STATS start marker missing")?;
-    let (_, tail) = rest.split_once(END).ok_or("STATS end marker missing")?;
-
+fn readme(old: &str, rows: &[Year]) -> String {
     let total_commits: u64 = rows.iter().map(|r| r.commits).sum();
     let total_all: u64 = rows.iter().map(|r| r.all).sum();
 
     let mut t = format!(
         "\n<img src=\"dashboard.svg\" alt=\"Commits per year\" width=\"100%\">\n\n\
-        **{}** commits · **{}** total contributions across active years\n\n\
+        **{}** commits · **{}** total contributions across active years · [View Live Portfolio]({SITE_URL})\n\n\
         <details>\n<summary><b>📅 View year-by-year breakdown</b></summary>\n<br>\n\n\
         | Year | Commits | Pull requests | Issues | All contributions |\n\
         | :--- | ---: | ---: | ---: | ---: |\n",
@@ -112,7 +110,17 @@ fn readme(old: &str, rows: &[Year]) -> Result<String, Box<dyn Error>> {
     }
     t += "\n</details>\n";
 
-    Ok(format!("{head}{START}{t}{END}{tail}"))
+    if let Some((head, rest)) = old.split_once(START) {
+        if let Some((_, tail)) = rest.split_once(END) {
+            return format!("{head}{START}{t}{END}{tail}");
+        }
+    }
+
+    // Fallback: appends the section cleanly if markers are ever missing from README.md
+    format!(
+        "{}\n\n---\n\n## 📊 GitHub Activity\n\n{START}{t}{END}\n",
+        old.trim_end()
+    )
 }
 
 fn fetch_all_years(
@@ -178,8 +186,12 @@ fn main() -> Result<(), Box<dyn Error>> {
     }
 
     let stats = json!({
+        "user": USER,
+        "portfolio": SITE_URL,
         "since": joined.year(),
         "updated": now.format("%d %B %Y").to_string(),
+        "totalCommits": rows.iter().map(|r| r.commits).sum::<u64>(),
+        "totalContributions": rows.iter().map(|r| r.all).sum::<u64>(),
         "years": rows.iter().map(|r| json!({
             "year": r.year,
             "commits": r.commits,
@@ -189,10 +201,10 @@ fn main() -> Result<(), Box<dyn Error>> {
         })).collect::<Vec<_>>(),
     });
 
-    let new_readme = readme(&fs::read_to_string("README.md")?, &rows)?;
-    fs::write("README.md", new_readme)?;
+    let new_readme = readme(&fs::read_to_string("README.md")?, &rows);
     fs::write("dashboard.svg", svg(&rows))?;
     fs::write("stats.json", serde_json::to_string_pretty(&stats)?)?;
+    fs::write("README.md", new_readme)?;
     Ok(())
 }
 
@@ -213,8 +225,12 @@ mod tests {
         let y = |year, commits| Year { year, commits, prs: 0, issues: 0, all: commits };
         let rows = active(vec![y(2026, 974), y(2024, 0), y(2014, 2)]);
         assert_eq!(rows.len(), 2);
-        let out = readme("a<!--STATS:START-->old<!--STATS:END-->b", &rows).unwrap();
+
+        let out = readme("a<!--STATS:START-->old<!--STATS:END-->b", &rows);
         assert!(out.contains("**976**") && !out.contains("2024") && !out.contains("old"));
+
+        let fallback = readme("# Header", &rows);
+        assert!(fallback.contains(START) && fallback.contains(END));
         assert!(svg(&rows).trim().ends_with("</svg>"));
     }
 }

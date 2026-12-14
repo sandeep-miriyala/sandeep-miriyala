@@ -7,6 +7,7 @@
   <meta name="description" content="Sandeep Miriyala builds practical software at the intersection of Agentic AI, WCAG 2.2 accessibility, and Indian languages. 13+ years in enterprise engineering." />
   <meta property="og:title" content="Sandeep Miriyala — Technical Lead & Agentic AI Builder" />
   <meta property="og:description" content="Local-first AI, Rust/WebAssembly performance, WCAG 2.2 accessibility, and Indic language computing." />
+  <meta property="og:url" content="https://sites.google.com/view/sandeepmiriyala" />
   <meta property="og:type" content="website" />
 
   <!-- Google Fonts: Anek Latin & Anek Telugu -->
@@ -41,7 +42,6 @@
   </script>
 
   <style>
-    /* Custom accessibility & motion enhancements */
     :root {
       --base-font-scale: 1;
     }
@@ -85,19 +85,16 @@
       scroll-behavior: auto !important;
     }
 
-    /* Glassmorphism utility */
     .glass-card {
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
     }
 
-    /* Focus visibility for WCAG 2.2 */
     :focus-visible {
       outline: 3px solid #f2a900 !important;
       outline-offset: 3px !important;
     }
 
-    /* Subtle gradient mesh background */
     .hero-glow {
       background-image:
         radial-gradient(at 12% 18%, rgba(59, 46, 140, 0.16) 0px, transparent 50%),
@@ -120,17 +117,15 @@
   </a>
 
   <!-- Top Navigation & WCAG 2.2 Copilot Bar -->
-  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-indigo-900/60 bg-white/80 dark:bg-[#0c0a20]/85 glass-card">
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-indigo-900/60 bg-white/85 dark:bg-[#0c0a20]/90 glass-card">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-      <!-- Brand Monogram -->
-      <a href="#" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-brand-indigo dark:text-white rounded-lg p-1">
+      <a href="#top" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-brand-indigo dark:text-white rounded-lg p-1">
         <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-royal to-brand-indigo dark:from-brand-gold dark:to-amber-500 text-white dark:text-brand-indigo flex items-center justify-center font-extrabold text-sm shadow-sm">
           SM
         </span>
         <span class="hidden sm:inline">Sandeep Miriyala</span>
       </a>
 
-      <!-- Navigation Links -->
       <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700 dark:text-indigo-200">
         <a href="#projects" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">Projects</a>
         <a href="#packages" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">YuktAI Ecosystem</a>
@@ -139,9 +134,7 @@
         <a href="#contact" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">Connect</a>
       </nav>
 
-      <!-- Controls: Theme + YuktAI-inspired A11y Copilot -->
       <div class="flex items-center gap-2">
-        <!-- Accessibility Copilot Trigger -->
         <button id="a11y-toggle-btn" type="button" aria-expanded="false" aria-controls="a11y-drawer"
           class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-300 dark:border-indigo-800 bg-white dark:bg-indigo-950/70 text-slate-800 dark:text-indigo-100 hover:border-brand-royal dark:hover:border-brand-gold transition-all shadow-sm"
           title="WCAG 2.2 Accessibility Controls">
@@ -152,15 +145,12 @@
           <span>WCAG 2.2</span>
         </button>
 
-        <!-- Theme Toggle Button -->
         <button id="theme-toggle" type="button" aria-label="Toggle dark or light color theme"
           class="p-2.5 rounded-xl border border-slate-300 dark:border-indigo-800 bg-white dark:bg-indigo-950/70 text-slate-800 dark:text-amber-300 hover:border-brand-royal dark:hover:border-brand-gold transition-all shadow-sm">
-          <!-- Sun icon (shown in dark mode) -->
           <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="12" cy="12" r="4" />
             <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
           </svg>
-          <!-- Moon icon (shown in light mode) -->
           <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
           </svg>
@@ -168,7 +158,7 @@
       </div>
     </div>
 
-    <!-- Collapsible WCAG 2.2 Accessibility Panel (Inspired by @yuktishaalaa/a11y) -->
+    <!-- Collapsible WCAG 2.2 Accessibility Panel -->
     <div id="a11y-drawer" class="hidden border-t border-slate-200 dark:border-indigo-800/80 bg-slate-100/95 dark:bg-[#131033]/95 px-4 py-3">
       <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
         <div class="flex items-center gap-2 font-bold text-brand-royal dark:text-brand-amber">
@@ -189,11 +179,10 @@
 
   <main id="main-content" class="hero-glow">
     <!-- 1. HERO SECTION -->
-    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/80 dark:border-indigo-900/60">
+    <section id="top" class="pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/80 dark:border-indigo-900/60">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10">
           <div class="max-w-3xl">
-            <!-- Status & IIT Patna Credential Pill -->
             <div class="flex flex-wrap items-center gap-2.5 mb-6">
               <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300/70 dark:border-emerald-700/60">
                 <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -204,7 +193,6 @@
               </span>
             </div>
 
-            <!-- Bilingual Hero Heading -->
             <div class="min-h-[4.2rem] sm:min-h-[5.5rem] flex items-center">
               <h1 id="hero-name" lang="en" aria-live="polite" class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-brand-indigo dark:text-white leading-tight">
                 Sandeep Miriyala
@@ -219,7 +207,6 @@
               I engineer practical, privacy-first software uniting <strong>Agentic AI</strong>, <strong>WCAG 2.2 accessibility</strong>, and <strong>Indian languages</strong>. With <strong>13+ years</strong> of enterprise software experience (Technical Lead since 2021) across banking, healthcare, telecom, insurance, and shipping, I turn complex domain challenges into fast, accessible products.
             </p>
 
-            <!-- Action Buttons + Bilingual Swap -->
             <div class="mt-8 flex flex-wrap items-center gap-3">
               <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm sm:text-base bg-brand-royal hover:bg-brand-indigo text-white dark:bg-brand-gold dark:hover:bg-amber-400 dark:text-brand-indigo shadow-md transition-all">
                 <span>Explore Featured Work</span>
@@ -272,7 +259,6 @@
           </div>
         </div>
 
-        <!-- Domain Experience Strip -->
         <div class="mt-10 pt-6 border-t border-slate-200/70 dark:border-indigo-900/50 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-indigo-300">
           <span class="font-bold text-slate-900 dark:text-white mr-1">Enterprise Domains:</span>
           <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Banking &amp; FinTech</span>
@@ -336,7 +322,7 @@
               </div>
             </div>
 
-            <!-- Interactive Mini-Demo: High-Speed Data Grid Concept -->
+            <!-- Interactive Mini-Demo -->
             <div class="lg:col-span-5 bg-black/35 border border-indigo-500/40 rounded-2xl p-4 sm:p-5">
               <div class="flex items-center justify-between gap-2 pb-3 border-b border-white/10">
                 <div>
@@ -366,9 +352,7 @@
                       <th class="py-2 px-3 text-right">Rows</th>
                     </tr>
                   </thead>
-                  <tbody id="mini-grid-body" class="divide-y divide-white/10 text-indigo-100">
-                    <!-- Populated via JS -->
-                  </tbody>
+                  <tbody id="mini-grid-body" class="divide-y divide-white/10 text-indigo-100"></tbody>
                 </table>
               </div>
             </div>
@@ -377,7 +361,6 @@
 
         <!-- Secondary Featured Cards Grid -->
         <div class="grid md:grid-cols-2 gap-6 mb-8">
-          <!-- AI Job Finder -->
           <article class="glass-card rounded-2xl p-6 sm:p-7 bg-white/90 dark:bg-[#17143a]/80 border border-slate-200 dark:border-indigo-800/80 shadow-sm flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
@@ -403,7 +386,6 @@
             </div>
           </article>
 
-          <!-- AksharaTantra -->
           <article class="glass-card rounded-2xl p-6 sm:p-7 bg-white/90 dark:bg-[#17143a]/80 border border-slate-200 dark:border-indigo-800/80 shadow-sm flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
@@ -479,7 +461,6 @@
             </p>
           </div>
 
-          <!-- Registry Filter Pills -->
           <div class="flex flex-wrap gap-2" role="group" aria-label="Filter packages by registry">
             <button type="button" data-registry="all" class="pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm">
               All (9)
@@ -496,16 +477,12 @@
           </div>
         </div>
 
-        <!-- Search Input for Packages -->
         <div class="mb-6">
           <input id="pkg-search" type="search" placeholder="Search packages (e.g., a11y, grid, setu, shubhalekha, cli)..." aria-label="Search YuktAI packages"
             class="w-full sm:max-w-md px-4 py-2.5 rounded-xl bg-white dark:bg-[#17143a] border border-slate-300 dark:border-indigo-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-indigo-400 shadow-sm" />
         </div>
 
-        <!-- Package Cards Grid -->
-        <div id="packages-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <!-- Rendered dynamically via JS -->
-        </div>
+        <div id="packages-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </div>
     </section>
 
@@ -521,7 +498,6 @@
             </p>
           </div>
 
-          <!-- Metric Switcher -->
           <div class="inline-flex rounded-xl p-1 bg-slate-200/80 dark:bg-indigo-950/90 border border-slate-300 dark:border-indigo-800" role="group" aria-label="Select contribution metric">
             <button type="button" data-metric="commits" class="metric-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-brand-gold text-brand-indigo shadow-sm">
               Commits
@@ -532,11 +508,8 @@
           </div>
         </div>
 
-        <!-- Chart & Breakdown Container -->
         <div class="rounded-3xl bg-[#17143a] text-white p-6 sm:p-8 border border-indigo-800/80 shadow-lg">
-          <div id="github-bars" class="space-y-4" role="list" aria-label="Yearly GitHub activity bar chart">
-            <!-- Populated via JS -->
-          </div>
+          <div id="github-bars" class="space-y-4" role="list" aria-label="Yearly GitHub activity bar chart"></div>
 
           <div class="mt-6 pt-5 border-t border-indigo-800/80 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-indigo-200">
             <div class="flex flex-wrap gap-5">
@@ -561,7 +534,6 @@
             <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-brand-indigo dark:text-white">Technologies &amp; Tooling</h2>
           </div>
 
-          <!-- Category Tabs -->
           <div class="flex flex-wrap gap-2" role="group" aria-label="Filter technologies by category">
             <button type="button" data-tech-cat="all" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm">
               All
@@ -581,9 +553,7 @@
           </div>
         </div>
 
-        <div id="tech-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
-          <!-- Populated dynamically via JS -->
-        </div>
+        <div id="tech-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3"></div>
       </div>
     </section>
 
@@ -614,6 +584,7 @@
             “Build something useful. Share what you learn. Keep improving.”
           </p>
           <p>
+            Official Portfolio: <a href="https://sites.google.com/view/sandeepmiriyala" target="_blank" rel="noopener noreferrer" class="underline hover:text-brand-royal dark:hover:text-brand-gold">sites.google.com/view/sandeepmiriyala</a> ·
             Featured projects are independently developed in my personal time and are not connected to my employer or its clients.
           </p>
         </footer>
@@ -621,7 +592,6 @@
     </section>
   </main>
 
-  <!-- Toast Notification for Copy-to-Clipboard -->
   <div id="toast" role="status" aria-live="polite"
     class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-xl bg-brand-indigo text-white dark:bg-brand-gold dark:text-brand-indigo font-bold text-xs sm:text-sm shadow-xl border border-brand-gold/40">
     Copied command to clipboard!
@@ -629,8 +599,10 @@
 
   <script>
     // =========================================================================
-    // 1. DATA DEFINITIONS (Verified from Sandeep Miriyala's Repositories)
+    // 1. DATA DEFINITIONS
     // =========================================================================
+    const RAW_STATS_URL = "https://raw.githubusercontent.com/sandeep-miriyala/sandeep-miriyala/main/stats.json";
+
     const YUKTAI_PACKAGES = [
       {
         name: "@yuktishaalaa/yuktai",
@@ -715,10 +687,9 @@
       { name: "xUnit & Playwright", cat: "Data" }
     ];
 
-    // Fallback GitHub stats matching Sandeep's real README & stats.json
     let githubStats = {
       since: 2013,
-      updated: "2026",
+      updated: "14 December 2026",
       years: [
         { year: 2026, commits: 979, prs: 6, issues: 0, all: 998 },
         { year: 2025, commits: 698, prs: 0, issues: 0, all: 704 },
@@ -737,23 +708,37 @@
     ];
 
     // =========================================================================
-    // 2. THEME & WCAG 2.2 ACCESSIBILITY CONTROLS
+    // 2. GOOGLE SITES SMOOTH IN-PAGE ANCHOR HANDLING
+    // =========================================================================
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", e => {
+        const id = anchor.getAttribute("href").slice(1);
+        const target = document.getElementById(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    // =========================================================================
+    // 3. THEME & WCAG 2.2 ACCESSIBILITY CONTROLS
     // =========================================================================
     const htmlEl = document.documentElement;
     const themeToggleBtn = document.getElementById("theme-toggle");
 
-    // Initialize theme from localStorage or system preference
-    const savedTheme = localStorage.getItem("sm-theme");
-    if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-      htmlEl.classList.add("dark");
-    }
+    try {
+      const savedTheme = localStorage.getItem("sm-theme");
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        htmlEl.classList.add("dark");
+      }
+    } catch (_) {}
 
     themeToggleBtn.addEventListener("click", () => {
       const isDark = htmlEl.classList.toggle("dark");
-      localStorage.setItem("sm-theme", isDark ? "dark" : "light");
+      try { localStorage.setItem("sm-theme", isDark ? "dark" : "light"); } catch (_) {}
     });
 
-    // Accessibility Drawer Toggle
     const a11yToggleBtn = document.getElementById("a11y-toggle-btn");
     const a11yDrawer = document.getElementById("a11y-drawer");
     a11yToggleBtn.addEventListener("click", () => {
@@ -762,11 +747,9 @@
       a11yDrawer.classList.toggle("hidden");
     });
 
-    // Font Scaling Buttons
     document.querySelectorAll(".font-scale-btn").forEach(btn => {
       btn.addEventListener("click", () => {
-        const scale = btn.dataset.fontScale;
-        htmlEl.style.setProperty("--base-font-scale", scale);
+        htmlEl.style.setProperty("--base-font-scale", btn.dataset.fontScale);
         document.querySelectorAll(".font-scale-btn").forEach(b => {
           b.className = "font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700";
         });
@@ -774,17 +757,13 @@
       });
     });
 
-    // High Contrast, Readable Spacing, Reduce Motion toggles
     function setupToggleButton(btnId, className) {
       const btn = document.getElementById(btnId);
       btn.addEventListener("click", () => {
         const active = htmlEl.classList.toggle(className);
         btn.setAttribute("aria-pressed", String(active));
-        if (active) {
-          btn.classList.add("ring-2", "ring-brand-gold");
-        } else {
-          btn.classList.remove("ring-2", "ring-brand-gold");
-        }
+        btn.classList.toggle("ring-2", active);
+        btn.classList.toggle("ring-brand-gold", active);
       });
     }
     setupToggleButton("toggle-contrast", "high-contrast");
@@ -792,7 +771,7 @@
     setupToggleButton("toggle-motion", "reduce-motion");
 
     // =========================================================================
-    // 3. BILINGUAL ENGLISH / TELUGU HERO TOGGLE
+    // 4. BILINGUAL ENGLISH / TELUGU HERO TOGGLE
     // =========================================================================
     const heroName = document.getElementById("hero-name");
     const langSwapBtn = document.getElementById("lang-swap-btn");
@@ -815,7 +794,7 @@
     });
 
     // =========================================================================
-    // 4. INTERACTIVE MINI-GRID DEMO (YuktAI Concept)
+    // 5. INTERACTIVE MINI-GRID DEMO
     // =========================================================================
     let sortAsc = true;
     const gridBody = document.getElementById("mini-grid-body");
@@ -872,7 +851,7 @@
     renderMiniGrid();
 
     // =========================================================================
-    // 5. YUKTAI 9-PACKAGE EXPLORER + CLIPBOARD COPY
+    // 6. YUKTAI 9-PACKAGE EXPLORER + CLIPBOARD COPY
     // =========================================================================
     let activeRegistry = "all";
     const packagesGrid = document.getElementById("packages-grid");
@@ -881,6 +860,23 @@
     let toastTimeout;
 
     function copyTextToClipboard(text) {
+      const showToast = () => {
+        toastEl.textContent = `Copied: ${text}`;
+        toastEl.classList.remove("opacity-0", "translate-y-2");
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.add("opacity-0", "translate-y-2");
+        }, 2200);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showToast).catch(() => fallbackCopy(text, showToast));
+      } else {
+        fallbackCopy(text, showToast);
+      }
+    }
+
+    function fallbackCopy(text, onSuccess) {
       const textarea = document.createElement("textarea");
       textarea.value = text;
       textarea.setAttribute("readonly", "");
@@ -890,15 +886,8 @@
       textarea.select();
       try {
         document.execCommand("copy");
-        toastEl.textContent = `Copied: ${text}`;
-        toastEl.classList.remove("opacity-0", "translate-y-2");
-        clearTimeout(toastTimeout);
-        toastTimeout = setTimeout(() => {
-          toastEl.classList.add("opacity-0", "translate-y-2");
-        }, 2200);
-      } catch (err) {
-        console.error("Copy failed", err);
-      }
+        onSuccess();
+      } catch (_) {}
       document.body.removeChild(textarea);
     }
 
@@ -975,7 +964,7 @@
     renderPackages();
 
     // =========================================================================
-    // 6. GITHUB ACTIVITY CHART (With Live stats.json Fetch Fallback)
+    // 7. GITHUB ACTIVITY CHART (Live Sync for Both GitHub Pages & Google Sites)
     // =========================================================================
     let activeMetric = "commits";
     const githubBarsContainer = document.getElementById("github-bars");
@@ -992,6 +981,14 @@
       document.getElementById("stat-total-commits").textContent = totalCommits.toLocaleString();
       document.getElementById("stat-total-prs").textContent = totalPrs.toLocaleString();
       document.getElementById("stat-total-all").textContent = totalAll.toLocaleString();
+
+      const subtitle = document.getElementById("stats-subtitle");
+      subtitle.replaceChildren();
+      const b1 = document.createElement("strong");
+      b1.textContent = totalCommits.toLocaleString();
+      const b2 = document.createElement("strong");
+      b2.textContent = totalAll.toLocaleString();
+      subtitle.append(b1, " commits · ", b2, ` total contributions since ${Number(githubStats.since)} (Updated ${String(githubStats.updated)})`);
 
       githubBarsContainer.replaceChildren();
       rows.forEach(row => {
@@ -1035,33 +1032,38 @@
       });
     });
 
-    // Attempt live fetch of stats.json when hosted on GitHub Pages / static host
+    function applyStatsData(data) {
+      if (data && Array.isArray(data.years) && data.years.length > 0) {
+        githubStats = {
+          since: data.since || githubStats.since,
+          updated: data.updated || githubStats.updated,
+          years: data.years.map((y, idx) => ({
+            year: y.year,
+            commits: y.commits ?? 0,
+            prs: y.prs ?? (githubStats.years[idx]?.prs || 0),
+            issues: y.issues ?? (githubStats.years[idx]?.issues || 0),
+            all: y.all ?? y.commits ?? 0
+          }))
+        };
+        renderGithubChart();
+      }
+    }
+
+    // Try local stats.json first (GitHub Pages), then raw.githubusercontent.com (Google Sites iframe)
     fetch("stats.json")
       .then(res => (res.ok ? res.json() : Promise.reject()))
-      .then(data => {
-        if (data && Array.isArray(data.years) && data.years.length > 0) {
-          githubStats = {
-            since: data.since || githubStats.since,
-            updated: data.updated || githubStats.updated,
-            years: data.years.map((y, idx) => ({
-              year: y.year,
-              commits: y.commits ?? 0,
-              prs: y.prs ?? (githubStats.years[idx]?.prs || 0),
-              issues: y.issues ?? (githubStats.years[idx]?.issues || 0),
-              all: y.all ?? y.commits ?? 0
-            }))
-          };
-          renderGithubChart();
-        }
-      })
-      .catch(() => {
-        // Uses verified built-in fallback data smoothly
-      });
+      .then(applyStatsData)
+      .catch(() =>
+        fetch(RAW_STATS_URL)
+          .then(res => (res.ok ? res.json() : Promise.reject()))
+          .then(applyStatsData)
+          .catch(() => {})
+      );
 
     renderGithubChart();
 
     // =========================================================================
-    // 7. FILTERABLE TECH STACK MATRIX
+    // 8. FILTERABLE TECH STACK MATRIX
     // =========================================================================
     let activeTechCat = "all";
     const techGrid = document.getElementById("tech-grid");
