@@ -1,206 +1,1103 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sandeep Miriyala — Technical Lead & Full-Stack AI Engineer</title>
-<meta name="description" content="Sandeep Miriyala builds practical software bringing together Agentic AI, WCAG 2.2 accessibility, and Indian languages.">
-<meta property="og:title" content="Sandeep Miriyala — Technical Lead & Full-Stack AI Engineer">
-<meta property="og:description" content="Building accessible, local-first software across AI, .NET, Rust/WASM, and Indian languages.">
-<meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&family=Anek+Telugu:wght@800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#f7f8fc;--surface:#ffffff;--ink:#17143a;--muted:#524f75;--accent:#3b2e8c;--gold:#f2a900;--line:#d9d9ea;--bar-bg:#e6e6f2}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#100e28;--surface:#17143a;--ink:#f1f0ff;--muted:#b5b2da;--accent:#bdb4ff;--line:#302c5c;--bar-bg:#231f52}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 "Anek Latin",system-ui,sans-serif}
-.wrap{width:min(68rem,100% - 2.5rem);margin:auto}
-a{color:var(--accent);text-underline-offset:.22em}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px;z-index:10}.skip:focus{left:1rem;top:1rem;background:var(--bg);color:var(--ink);padding:.6rem 1rem;border:2px solid var(--gold);font-weight:600}
-nav{display:flex;flex-wrap:wrap;gap:1.5rem;padding:1.25rem 0}
-nav a{text-decoration:none;font-weight:600}
-nav a:hover{text-decoration:underline}
-header{padding:3.5rem 0 4.5rem;border-bottom:8px solid var(--gold)}
-h1{font-size:clamp(3rem,10.5vw,7.5rem);line-height:1.15;margin:0;font-weight:800;min-height:2.3em}
-h1:lang(te){font-family:"Anek Telugu",sans-serif}
-h2{font-size:2.15rem;line-height:1.2;margin:0 0 1.5rem}
-h3{margin:0 0 .4rem;font-size:1.45rem}
-p{max-width:44rem}
-.lead{font-size:clamp(1.25rem,2.5vw,1.5rem);color:var(--muted);margin:1rem 0 2rem}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-flex;align-items:center;padding:.7rem 1.3rem;border:2px solid var(--accent);border-radius:.45rem;font-weight:600;text-decoration:none;background:transparent;color:var(--accent);font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .12s ease,opacity .12s ease}
-.btn:hover{opacity:.9;transform:translateY(-1px)}
-.primary{background:var(--accent);color:var(--bg)}
-section{padding:4rem 0;border-bottom:1px solid var(--line)}
-.feature{background:#17143a;color:#f1f0ff;border:1px solid #302c5c;border-radius:1rem;padding:clamp(1.5rem,4.5vw,2.75rem)}
-.feature p{color:#dcd9f8}
-.feature .tag{display:inline-block;font-size:.85rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:#ffd166;margin-bottom:.5rem}
-.feature-links{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.25rem;font-weight:600}
-.feature a{color:#ffd166}
-.grid{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));margin-top:2rem}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:.85rem;padding:1.5rem}
-.card p{margin:.5rem 0 1rem;color:var(--muted);font-size:1.05rem}
-.card-links{display:flex;flex-wrap:wrap;gap:1rem;font-size:.98rem;font-weight:600}
-.bar{display:grid;grid-template-columns:3.5rem 1fr 4.5rem;gap:1rem;align-items:center;margin:.65rem 0}
-.bar-year{font-weight:600;font-variant-numeric:tabular-nums}
-.bar-track{background:var(--bar-bg);border-radius:.3rem;height:1.45rem;overflow:hidden}
-.bar-fill{display:block;height:100%;background:var(--gold);border-radius:.3rem;min-width:4px;transition:width .4s ease}
-.bar-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:1rem}
-dt{font-weight:600;font-size:1.15rem}
-dd{margin:.2rem 0 1.35rem;color:var(--muted)}
-footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<nav aria-label="Main">
-  <a href="#work">Work</a>
-  <a href="#activity">Activity</a>
-  <a href="#skills">Skills</a>
-  <a href="#contact">Contact</a>
-</nav>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandeep Miriyala — Technical Lead · Full-Stack Architect · Agentic AI Builder</title>
+  <meta name="description" content="Sandeep Miriyala builds practical software at the intersection of Agentic AI, WCAG 2.2 accessibility, and Indian languages. 13+ years in enterprise engineering." />
+  <meta property="og:title" content="Sandeep Miriyala — Technical Lead & Agentic AI Builder" />
+  <meta property="og:description" content="Local-first AI, Rust/WebAssembly performance, WCAG 2.2 accessibility, and Indic language computing." />
+  <meta property="og:type" content="website" />
 
-<header>
-  <h1 id="name" aria-live="polite">Sandeep Miriyala</h1>
-  <p class="lead">I build practical software bringing together Agentic AI, WCAG 2.2 accessibility, and Indian languages. 13+ years in engineering, Technical Lead since 2021.</p>
-  <div class="actions">
-    <a class="btn primary" href="#work">See my work</a>
-    <button class="btn" id="swap" type="button" aria-pressed="false">Show my name in Telugu</button>
-  </div>
-</header>
+  <!-- Google Fonts: Anek Latin & Anek Telugu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700;800&family=Anek+Telugu:wght@700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-<main id="main">
-<section id="work">
-  <h2>Featured Work</h2>
-  <article class="feature">
-    <span class="tag">Flagship Ecosystem · Rust + WebAssembly + WebMCP</span>
-    <h3>YuktAI — Accessible, Local-First Web &amp; AI Toolkit</h3>
-    <p>An open-source toolkit for Next.js, React, and vanilla web apps featuring a Rust/WASM data grid that sorts 10 lakh (1M) rows in under a second, standalone WCAG 2.2 accessibility controls, and support across 22 Indian languages.</p>
-    <div class="feature-links">
-      <a href="https://sandeep-miriyala.github.io/yuktai/">Explore live docs &amp; demos</a>
-      <a href="https://github.com/sandeep-miriyala/yuktai">Read the code on GitHub</a>
-    </div>
-  </article>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Anek Latin"', 'system-ui', 'sans-serif'],
+            telugu: ['"Anek Telugu"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              indigo: '#17143a',
+              royal: '#3b2e8c',
+              gold: '#f2a900',
+              amber: '#ffd166',
+              teal: '#0f766e',
+            }
+          }
+        }
+      }
+    };
+  </script>
 
-  <div class="grid">
-    <article class="card">
-      <h3>AI Job Finder</h3>
-      <p>Autonomous agent running 4x daily via GitHub Actions to score engineering roles with Groq AI, highlight skill gaps, draft cover letters, and track applications in a PWA.</p>
-      <div class="card-links">
-        <a href="https://sandeep-miriyala.github.io/job-finder/">Live dashboard</a>
-        <a href="https://github.com/sandeep-miriyala/job-finder">Source code</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>AksharaTantra</h3>
-      <p>Dedicated platform for Indian language computing, orthographic script utilities, and accessible digital tools designed for Indic languages on the web.</p>
-      <div class="card-links">
-        <a href="https://aksharatantra.miriyala.in/">Visit platform</a>
-      </div>
-    </article>
-
-    <article class="card">
-      <h3>AIHACK</h3>
-      <p>Free, privacy-first browser AI tools for Indian languages, featuring client-side OCR, speech utilities, and local document analysis.</p>
-      <div class="card-links">
-        <a href="https://github.com/sandeep-miriyala/AIHACK">Source code</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="activity">
-  <h2>Commits by year</h2>
-  <div id="chart"><p>See my <a href="https://github.com/sandeep-miriyala">activity on GitHub</a>.</p></div>
-</section>
-
-<section id="skills">
-  <h2>Skills</h2>
-  <dl class="grid">
-    <div>
-      <dt>Front end &amp; Accessibility</dt>
-      <dd>React, Next.js, TypeScript, JavaScript, WebAssembly, PWA, WCAG 2.2</dd>
-      <dt>Back end &amp; Systems</dt>
-      <dd>C#, .NET, ASP.NET Web API, Python (FastAPI, Django, Flask), Rust</dd>
-    </div>
-    <div>
-      <dt>AI &amp; Agentic Workflows</dt>
-      <dd>RAG, LangGraph, LangChain, MCP, WebMCP, Chrome Built-in AI, Groq</dd>
-      <dt>Data &amp; Delivery</dt>
-      <dd>SQL Server, PostgreSQL, Redis, pgvector, Azure DevOps, GitHub Actions</dd>
-    </div>
-  </dl>
-</section>
-
-<section id="contact">
-  <h2>Let’s talk</h2>
-  <p>I’m open to opportunities in .NET architecture, full-stack development, and AI engineering.</p>
-  <div class="actions">
-    <a class="btn primary" href="https://www.linkedin.com/in/sandeepmiriyala">Message me on LinkedIn</a>
-    <a class="btn" href="https://github.com/sandeep-miriyala">Follow on GitHub</a>
-  </div>
-</section>
-</main>
-
-<footer>Featured projects are independently developed in my personal time and are not connected to my employer or its clients.</footer>
-</div>
-
-<script>
-const h = document.getElementById('name'), b = document.getElementById('swap');
-b.addEventListener('click', () => {
-  const te = b.getAttribute('aria-pressed') !== 'true';
-  h.textContent = te ? 'సందీప్ మిరియాల' : 'Sandeep Miriyala';
-  h.lang = te ? 'te' : 'en';
-  b.setAttribute('aria-pressed', String(te));
-  b.textContent = te ? 'Show my name in English' : 'Show my name in Telugu';
-});
-
-fetch('stats.json')
-  .then(r => r.ok ? r.json() : Promise.reject())
-  .then(s => {
-    const chart = document.getElementById('chart');
-    const peak = Math.max(1, ...s.years.map(y => Number(y.commits) || 0));
-    const total = s.years.reduce((a, y) => a + (Number(y.commits) || 0), 0);
-
-    const summary = document.createElement('p');
-    summary.textContent = `${total.toLocaleString()} commits on GitHub since ${Number(s.since)}. Updated ${String(s.updated)}.`;
-    chart.replaceChildren(summary);
-
-    for (const y of s.years) {
-      const commits = Number(y.commits) || 0;
-      const row = document.createElement('div');
-      row.className = 'bar';
-      row.setAttribute('role', 'img');
-      row.setAttribute('aria-label', `${Number(y.year)}: ${commits.toLocaleString()} commits`);
-
-      const yr = document.createElement('span');
-      yr.className = 'bar-year';
-      yr.textContent = String(Number(y.year));
-
-      const track = document.createElement('span');
-      track.className = 'bar-track';
-
-      const fill = document.createElement('span');
-      fill.className = 'bar-fill';
-      fill.style.width = `${(100 * commits / peak).toFixed(1)}%`;
-      track.appendChild(fill);
-
-      const val = document.createElement('span');
-      val.className = 'bar-val';
-      val.textContent = commits.toLocaleString();
-
-      row.append(yr, track, val);
-      chart.appendChild(row);
+  <style>
+    /* Custom accessibility & motion enhancements */
+    :root {
+      --base-font-scale: 1;
     }
-  })
-  .catch(() => {});
-</script>
+    html {
+      font-size: calc(16px * var(--base-font-scale));
+    }
+
+    /* High contrast mode */
+    html.high-contrast body {
+      background-color: #000000 !important;
+      color: #ffffff !important;
+    }
+    html.high-contrast .glass-card {
+      background: #0a0a0a !important;
+      border: 2px solid #ffd166 !important;
+      box-shadow: none !important;
+    }
+    html.high-contrast .text-muted-adaptive {
+      color: #f3f4f6 !important;
+    }
+
+    /* Dyslexia-friendly spacing mode */
+    html.dyslexia-spacing body {
+      letter-spacing: 0.045em;
+      word-spacing: 0.12em;
+      line-height: 1.8;
+    }
+
+    /* Reduced motion override */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    /* Glassmorphism utility */
+    .glass-card {
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Focus visibility for WCAG 2.2 */
+    :focus-visible {
+      outline: 3px solid #f2a900 !important;
+      outline-offset: 3px !important;
+    }
+
+    /* Subtle gradient mesh background */
+    .hero-glow {
+      background-image:
+        radial-gradient(at 12% 18%, rgba(59, 46, 140, 0.16) 0px, transparent 50%),
+        radial-gradient(at 88% 12%, rgba(242, 169, 0, 0.14) 0px, transparent 48%),
+        radial-gradient(at 50% 85%, rgba(15, 118, 110, 0.10) 0px, transparent 50%);
+    }
+    .dark .hero-glow {
+      background-image:
+        radial-gradient(at 12% 18%, rgba(99, 102, 241, 0.22) 0px, transparent 52%),
+        radial-gradient(at 88% 12%, rgba(242, 169, 0, 0.14) 0px, transparent 48%),
+        radial-gradient(at 50% 85%, rgba(20, 184, 166, 0.14) 0px, transparent 50%);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 dark:bg-[#0c0a20] dark:text-indigo-50 transition-colors duration-200 selection:bg-brand-gold selection:text-brand-indigo antialiased">
+  <!-- WCAG 2.2 Skip Link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-brand-gold focus:text-brand-indigo focus:font-bold focus:shadow-lg">
+    Skip to main content
+  </a>
+
+  <!-- Top Navigation & WCAG 2.2 Copilot Bar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-indigo-900/60 bg-white/80 dark:bg-[#0c0a20]/85 glass-card">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Monogram -->
+      <a href="#" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-brand-indigo dark:text-white rounded-lg p-1">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-royal to-brand-indigo dark:from-brand-gold dark:to-amber-500 text-white dark:text-brand-indigo flex items-center justify-center font-extrabold text-sm shadow-sm">
+          SM
+        </span>
+        <span class="hidden sm:inline">Sandeep Miriyala</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700 dark:text-indigo-200">
+        <a href="#projects" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">Projects</a>
+        <a href="#packages" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">YuktAI Ecosystem</a>
+        <a href="#activity" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">GitHub Stats</a>
+        <a href="#stack" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">Tech Stack</a>
+        <a href="#contact" class="hover:text-brand-royal dark:hover:text-brand-amber transition-colors py-1">Connect</a>
+      </nav>
+
+      <!-- Controls: Theme + YuktAI-inspired A11y Copilot -->
+      <div class="flex items-center gap-2">
+        <!-- Accessibility Copilot Trigger -->
+        <button id="a11y-toggle-btn" type="button" aria-expanded="false" aria-controls="a11y-drawer"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-300 dark:border-indigo-800 bg-white dark:bg-indigo-950/70 text-slate-800 dark:text-indigo-100 hover:border-brand-royal dark:hover:border-brand-gold transition-all shadow-sm"
+          title="WCAG 2.2 Accessibility Controls">
+          <svg class="w-4 h-4 text-brand-royal dark:text-brand-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="5" r="2" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 9h14M12 9v6m0 0l-3 6m3-6l3 6" />
+          </svg>
+          <span>WCAG 2.2</span>
+        </button>
+
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" type="button" aria-label="Toggle dark or light color theme"
+          class="p-2.5 rounded-xl border border-slate-300 dark:border-indigo-800 bg-white dark:bg-indigo-950/70 text-slate-800 dark:text-amber-300 hover:border-brand-royal dark:hover:border-brand-gold transition-all shadow-sm">
+          <!-- Sun icon (shown in dark mode) -->
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible WCAG 2.2 Accessibility Panel (Inspired by @yuktishaalaa/a11y) -->
+    <div id="a11y-drawer" class="hidden border-t border-slate-200 dark:border-indigo-800/80 bg-slate-100/95 dark:bg-[#131033]/95 px-4 py-3">
+      <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+        <div class="flex items-center gap-2 font-bold text-brand-royal dark:text-brand-amber">
+          <span>♿ WCAG 2.2 Display Controls</span>
+          <span class="hidden sm:inline font-normal text-slate-600 dark:text-indigo-300">(Powered by YuktAI A11y principles)</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-font-scale="1" class="font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo">100% Text</button>
+          <button type="button" data-font-scale="1.12" class="font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700">112% Text</button>
+          <button type="button" data-font-scale="1.25" class="font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700">125% Text</button>
+          <button id="toggle-contrast" type="button" aria-pressed="false" class="px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700">High Contrast</button>
+          <button id="toggle-dyslexia" type="button" aria-pressed="false" class="px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700">Readable Spacing</button>
+          <button id="toggle-motion" type="button" aria-pressed="false" class="px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700">Reduce Motion</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="hero-glow">
+    <!-- 1. HERO SECTION -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/80 dark:border-indigo-900/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10">
+          <div class="max-w-3xl">
+            <!-- Status & IIT Patna Credential Pill -->
+            <div class="flex flex-wrap items-center gap-2.5 mb-6">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-900 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300/70 dark:border-emerald-700/60">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Open to .NET Architecture &amp; AI Engineering Roles
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-950 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/70 dark:border-amber-700/60">
+                🎓 Generative AI Certified · IIT Patna (2026)
+              </span>
+            </div>
+
+            <!-- Bilingual Hero Heading -->
+            <div class="min-h-[4.2rem] sm:min-h-[5.5rem] flex items-center">
+              <h1 id="hero-name" lang="en" aria-live="polite" class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-brand-indigo dark:text-white leading-tight">
+                Sandeep Miriyala
+              </h1>
+            </div>
+
+            <p class="mt-2 text-lg sm:text-2xl font-bold text-brand-royal dark:text-brand-amber">
+              Technical Lead · Full-Stack Architect · Agentic AI Builder
+            </p>
+
+            <p class="mt-5 text-base sm:text-lg text-slate-700 dark:text-indigo-200/90 text-muted-adaptive leading-relaxed max-w-2xl">
+              I engineer practical, privacy-first software uniting <strong>Agentic AI</strong>, <strong>WCAG 2.2 accessibility</strong>, and <strong>Indian languages</strong>. With <strong>13+ years</strong> of enterprise software experience (Technical Lead since 2021) across banking, healthcare, telecom, insurance, and shipping, I turn complex domain challenges into fast, accessible products.
+            </p>
+
+            <!-- Action Buttons + Bilingual Swap -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm sm:text-base bg-brand-royal hover:bg-brand-indigo text-white dark:bg-brand-gold dark:hover:bg-amber-400 dark:text-brand-indigo shadow-md transition-all">
+                <span>Explore Featured Work</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+
+              <button id="lang-swap-btn" type="button" aria-pressed="false"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm sm:text-base border-2 border-brand-royal dark:border-brand-amber text-brand-royal dark:text-brand-amber bg-white/80 dark:bg-indigo-950/60 hover:bg-brand-royal/10 dark:hover:bg-brand-amber/10 transition-all">
+                <span class="font-telugu text-base">తెలుగు</span>
+                <span id="lang-swap-label">Show name in Telugu</span>
+              </button>
+
+              <a href="https://aksharatantra.miriyala.in/" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm sm:text-base border border-slate-300 dark:border-indigo-700 bg-white/80 dark:bg-indigo-950/50 text-slate-800 dark:text-indigo-100 hover:border-amber-500 transition-all">
+                <span>AksharaTantra</span>
+                <svg class="w-3.5 h-3.5 opacity-75" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 7v12h12"/></svg>
+              </a>
+
+              <a href="https://github.com/sandeep-miriyala" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm sm:text-base border border-slate-300 dark:border-indigo-700 bg-white/80 dark:bg-indigo-950/50 text-slate-800 dark:text-indigo-100 hover:border-slate-500 transition-all">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/sandeepmiriyala" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm sm:text-base border border-slate-300 dark:border-indigo-700 bg-white/80 dark:bg-indigo-950/50 text-slate-800 dark:text-indigo-100 hover:border-blue-500 transition-all">
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Highlight Metric Cards -->
+          <div class="grid grid-cols-2 gap-3.5 sm:gap-4 lg:w-80 shrink-0">
+            <div class="glass-card rounded-2xl p-4 sm:p-5 bg-white/80 dark:bg-[#17143a]/85 border border-slate-200 dark:border-indigo-800/80 shadow-sm">
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-royal dark:text-brand-gold">13+</div>
+              <div class="mt-1 text-xs sm:text-sm font-semibold text-slate-600 dark:text-indigo-200 text-muted-adaptive">Years Enterprise Engineering</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4 sm:p-5 bg-white/80 dark:bg-[#17143a]/85 border border-slate-200 dark:border-indigo-800/80 shadow-sm">
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-teal dark:text-teal-300">9</div>
+              <div class="mt-1 text-xs sm:text-sm font-semibold text-slate-600 dark:text-indigo-200 text-muted-adaptive">Published OSS Packages</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4 sm:p-5 bg-white/80 dark:bg-[#17143a]/85 border border-slate-200 dark:border-indigo-800/80 shadow-sm">
+              <div class="text-2xl sm:text-3xl font-extrabold text-brand-indigo dark:text-white" id="hero-commit-count">1,679</div>
+              <div class="mt-1 text-xs sm:text-sm font-semibold text-slate-600 dark:text-indigo-200 text-muted-adaptive">GitHub Commits</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4 sm:p-5 bg-white/80 dark:bg-[#17143a]/85 border border-slate-200 dark:border-indigo-800/80 shadow-sm">
+              <div class="text-2xl sm:text-3xl font-extrabold text-amber-600 dark:text-amber-300">22</div>
+              <div class="mt-1 text-xs sm:text-sm font-semibold text-slate-600 dark:text-indigo-200 text-muted-adaptive">Indian Languages Supported</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Domain Experience Strip -->
+        <div class="mt-10 pt-6 border-t border-slate-200/70 dark:border-indigo-900/50 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-600 dark:text-indigo-300">
+          <span class="font-bold text-slate-900 dark:text-white mr-1">Enterprise Domains:</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Banking &amp; FinTech</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Healthcare</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Telecom</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Insurance</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-200/70 dark:bg-indigo-900/50">Global Shipping</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED PROJECTS & LIVE BENCHMARK -->
+    <section id="projects" class="py-16 sm:py-20 border-b border-slate-200/80 dark:border-indigo-900/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-royal dark:text-brand-gold">Open Source &amp; Production Systems</span>
+            <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-brand-indigo dark:text-white">Featured Engineering Projects</h2>
+          </div>
+          <a href="https://github.com/sandeep-miriyala?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-brand-royal dark:text-brand-amber hover:underline">
+            Browse all repositories →
+          </a>
+        </div>
+
+        <!-- Flagship Spotlight: YuktAI -->
+        <article class="rounded-3xl bg-gradient-to-br from-[#17143a] via-[#1f1a52] to-[#131033] text-white p-6 sm:p-10 shadow-xl border border-indigo-700/60 mb-8">
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7">
+              <div class="flex flex-wrap items-center gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wide bg-brand-gold text-brand-indigo">
+                  Flagship Ecosystem
+                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-amber-200">
+                  Rust · WebAssembly · Next.js · WebMCP
+                </span>
+              </div>
+
+              <h3 class="text-2xl sm:text-4xl font-extrabold tracking-tight">
+                YuktAI — Accessible, Local-First Web &amp; AI Toolkit
+              </h3>
+              <p class="mt-2 text-amber-300 font-semibold text-base sm:text-lg">
+                Web apps everyone can use, in 22 Indian languages — running entirely in the browser.
+              </p>
+              <p class="mt-4 text-indigo-100/90 text-sm sm:text-base leading-relaxed">
+                A free, open-source toolkit for Next.js, React, plain HTML, and jQuery (<code class="font-mono text-amber-300 bg-black/30 px-1.5 py-0.5 rounded">npm create yuktai@latest</code>) featuring a <strong>Rust/WASM data grid that sorts 10 lakh (1M) rows in under a second</strong>, built-in WCAG 2.2 accessibility controls, Telugu &amp; Indic voice/collation support, 80+ MUI-compatible UI components, and WebMCP integration for browser AI agents.
+              </p>
+
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a href="https://sandeep-miriyala.github.io/yuktai/" target="_blank" rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl font-bold text-sm bg-brand-gold hover:bg-amber-400 text-brand-indigo transition-colors">
+                  Live Docs &amp; Demos
+                </a>
+                <a href="https://github.com/sandeep-miriyala/yuktai" target="_blank" rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl font-bold text-sm bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-colors">
+                  GitHub Source
+                </a>
+                <a href="#packages"
+                  class="px-4 py-2.5 rounded-xl font-bold text-sm text-amber-300 hover:underline">
+                  Explore 9 Packages ↓
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Mini-Demo: High-Speed Data Grid Concept -->
+            <div class="lg:col-span-5 bg-black/35 border border-indigo-500/40 rounded-2xl p-4 sm:p-5">
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-white/10">
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Interactive Grid Preview</div>
+                  <div class="text-xs text-indigo-200">Indic Collation &amp; Instant Sort</div>
+                </div>
+                <span id="grid-bench-badge" class="font-mono text-xs px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                  Sorted in 0.14 ms
+                </span>
+              </div>
+
+              <div class="mt-3 flex gap-2">
+                <input id="grid-search" type="search" placeholder="Filter Telugu / English..." aria-label="Filter sample dataset"
+                  class="w-full px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-sm text-white placeholder-indigo-300 focus:outline-none" />
+                <button id="grid-sort-btn" type="button"
+                  class="shrink-0 px-3 py-1.5 rounded-lg bg-brand-gold text-brand-indigo font-bold text-xs hover:bg-amber-400 transition-colors">
+                  Sort Rows ⇅
+                </button>
+              </div>
+
+              <div class="mt-3 overflow-hidden rounded-xl border border-white/10">
+                <table class="w-full text-left text-xs">
+                  <thead class="bg-white/10 text-indigo-200">
+                    <tr>
+                      <th class="py-2 px-3">Language</th>
+                      <th class="py-2 px-3">Script Sample</th>
+                      <th class="py-2 px-3 text-right">Rows</th>
+                    </tr>
+                  </thead>
+                  <tbody id="mini-grid-body" class="divide-y divide-white/10 text-indigo-100">
+                    <!-- Populated via JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Featured Cards Grid -->
+        <div class="grid md:grid-cols-2 gap-6 mb-8">
+          <!-- AI Job Finder -->
+          <article class="glass-card rounded-2xl p-6 sm:p-7 bg-white/90 dark:bg-[#17143a]/80 border border-slate-200 dark:border-indigo-800/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-100 text-teal-900 dark:bg-teal-950 dark:text-teal-300">
+                  Autonomous AI Agent
+                </span>
+                <span class="font-mono text-xs text-slate-500 dark:text-indigo-300">Rust · Groq · PWA</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-brand-indigo dark:text-white">
+                AI Job Finder
+              </h3>
+              <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-indigo-200 text-muted-adaptive leading-relaxed">
+                Searches job platforms and hiring posts <strong>4 times a day</strong> via GitHub Actions, scores roles against your skills using Groq AI, identifies skill gaps, drafts tailored cover letters, and tracks applications in an installable PWA dashboard.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/80 dark:border-indigo-800/60 flex flex-wrap gap-3 text-sm font-bold">
+              <a href="https://sandeep-miriyala.github.io/job-finder/" target="_blank" rel="noopener noreferrer" class="text-brand-teal dark:text-teal-300 hover:underline">
+                Open Live Dashboard →
+              </a>
+              <a href="https://github.com/sandeep-miriyala/job-finder" target="_blank" rel="noopener noreferrer" class="text-slate-700 dark:text-indigo-200 hover:underline">
+                GitHub Repo
+              </a>
+            </div>
+          </article>
+
+          <!-- AksharaTantra -->
+          <article class="glass-card rounded-2xl p-6 sm:p-7 bg-white/90 dark:bg-[#17143a]/80 border border-slate-200 dark:border-indigo-800/80 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-100 text-amber-950 dark:bg-amber-950/80 dark:text-amber-300">
+                  Indic Language Platform
+                </span>
+                <span class="font-mono text-xs text-slate-500 dark:text-indigo-300">Scripts · Orthography</span>
+              </div>
+              <h3 class="text-xl sm:text-2xl font-extrabold text-brand-indigo dark:text-white">
+                AksharaTantra
+              </h3>
+              <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-indigo-200 text-muted-adaptive leading-relaxed">
+                A dedicated platform for Indian language computing, orthographic script utilities, and accessible digital tools engineered to make Indic scripts first-class citizens across modern web applications.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200/80 dark:border-indigo-800/60 flex flex-wrap gap-3 text-sm font-bold">
+              <a href="https://aksharatantra.miriyala.in/" target="_blank" rel="noopener noreferrer" class="text-amber-700 dark:text-amber-300 hover:underline">
+                Visit AksharaTantra →
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Contributions Row -->
+        <div class="grid sm:grid-cols-3 gap-4">
+          <a href="https://github.com/sandeep-miriyala/AIHACK" target="_blank" rel="noopener noreferrer"
+            class="group glass-card rounded-2xl p-5 bg-white/75 dark:bg-[#17143a]/60 border border-slate-200 dark:border-indigo-800/70 hover:border-brand-royal dark:hover:border-brand-gold transition-all">
+            <div class="flex items-center justify-between">
+              <h4 class="font-extrabold text-base text-brand-indigo dark:text-white group-hover:text-brand-royal dark:group-hover:text-brand-gold">AIHACK</h4>
+              <span class="text-xs font-mono text-slate-500 dark:text-indigo-300">Browser AI</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-indigo-200 text-muted-adaptive">
+              Free client-side AI tools for Indian languages including OCR, speech, and document analysis.
+            </p>
+          </a>
+
+          <a href="https://github.com/sandeep-miriyala/yuktai" target="_blank" rel="noopener noreferrer"
+            class="group glass-card rounded-2xl p-5 bg-white/75 dark:bg-[#17143a]/60 border border-slate-200 dark:border-indigo-800/70 hover:border-brand-royal dark:hover:border-brand-gold transition-all">
+            <div class="flex items-center justify-between">
+              <h4 class="font-extrabold text-base text-brand-indigo dark:text-white group-hover:text-brand-royal dark:group-hover:text-brand-gold">
+                <span class="font-telugu">పద్యాలవాల</span> (Padyalavala)
+              </h4>
+              <span class="text-xs font-mono text-slate-500 dark:text-indigo-300">Rust + Audio</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-indigo-200 text-muted-adaptive">
+              Telugu poetry web app featuring Rust-powered search, Telugu Grid AI Assistant, and audio playback.
+            </p>
+          </a>
+
+          <a href="https://hub.xerj.org/contributors/sandeepmiriyala03" target="_blank" rel="noopener noreferrer"
+            class="group glass-card rounded-2xl p-5 bg-white/75 dark:bg-[#17143a]/60 border border-slate-200 dark:border-indigo-800/70 hover:border-brand-royal dark:hover:border-brand-gold transition-all">
+            <div class="flex items-center justify-between">
+              <h4 class="font-extrabold text-base text-brand-indigo dark:text-white group-hover:text-brand-royal dark:group-hover:text-brand-gold">XERJ Corpus Hub</h4>
+              <span class="text-xs font-mono text-slate-500 dark:text-indigo-300">Open Data</span>
+            </div>
+            <p class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-indigo-200 text-muted-adaptive">
+              Open Indic language dataset contributions advancing Telugu and Indian language NLP.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE YUKTAI 9-PACKAGE EXPLORER -->
+    <section id="packages" class="py-16 sm:py-20 border-b border-slate-200/80 dark:border-indigo-900/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal dark:text-teal-300">Multi-Registry Distribution</span>
+            <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-brand-indigo dark:text-white">YuktAI Package Ecosystem (9 Packages)</h2>
+            <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-indigo-200 text-muted-adaptive">
+              Published across <strong>npm</strong>, <strong>PyPI</strong>, and <strong>crates.io</strong>. Filter by registry or click any install command to copy.
+            </p>
+          </div>
+
+          <!-- Registry Filter Pills -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter packages by registry">
+            <button type="button" data-registry="all" class="pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm">
+              All (9)
+            </button>
+            <button type="button" data-registry="npm" class="pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              npm (7)
+            </button>
+            <button type="button" data-registry="PyPI" class="pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              PyPI (1)
+            </button>
+            <button type="button" data-registry="crates.io" class="pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              crates.io (1)
+            </button>
+          </div>
+        </div>
+
+        <!-- Search Input for Packages -->
+        <div class="mb-6">
+          <input id="pkg-search" type="search" placeholder="Search packages (e.g., a11y, grid, setu, shubhalekha, cli)..." aria-label="Search YuktAI packages"
+            class="w-full sm:max-w-md px-4 py-2.5 rounded-xl bg-white dark:bg-[#17143a] border border-slate-300 dark:border-indigo-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-indigo-400 shadow-sm" />
+        </div>
+
+        <!-- Package Cards Grid -->
+        <div id="packages-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Rendered dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE GITHUB ACTIVITY DASHBOARD -->
+    <section id="activity" class="py-16 sm:py-20 border-b border-slate-200/80 dark:border-indigo-900/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-royal dark:text-brand-gold">Open-Source Velocity</span>
+            <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-brand-indigo dark:text-white">GitHub Activity &amp; Contributions</h2>
+            <p id="stats-subtitle" class="mt-1 text-sm sm:text-base text-slate-600 dark:text-indigo-200 text-muted-adaptive">
+              <strong>1,679</strong> commits · <strong>1,707</strong> total contributions since 2013
+            </p>
+          </div>
+
+          <!-- Metric Switcher -->
+          <div class="inline-flex rounded-xl p-1 bg-slate-200/80 dark:bg-indigo-950/90 border border-slate-300 dark:border-indigo-800" role="group" aria-label="Select contribution metric">
+            <button type="button" data-metric="commits" class="metric-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-brand-gold text-brand-indigo shadow-sm">
+              Commits
+            </button>
+            <button type="button" data-metric="all" class="metric-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-700 dark:text-indigo-200">
+              All Contributions
+            </button>
+          </div>
+        </div>
+
+        <!-- Chart & Breakdown Container -->
+        <div class="rounded-3xl bg-[#17143a] text-white p-6 sm:p-8 border border-indigo-800/80 shadow-lg">
+          <div id="github-bars" class="space-y-4" role="list" aria-label="Yearly GitHub activity bar chart">
+            <!-- Populated via JS -->
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-indigo-800/80 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-indigo-200">
+            <div class="flex flex-wrap gap-5">
+              <span>Total Commits: <strong id="stat-total-commits" class="text-white">1,679</strong></span>
+              <span>Pull Requests: <strong id="stat-total-prs" class="text-amber-300">6</strong></span>
+              <span>All Contributions: <strong id="stat-total-all" class="text-teal-300">1,707</strong></span>
+            </div>
+            <a href="https://github.com/sandeep-miriyala" target="_blank" rel="noopener noreferrer" class="font-bold text-brand-gold hover:underline">
+              View live profile @sandeep-miriyala →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FILTERABLE TECH STACK MATRIX -->
+    <section id="stack" class="py-16 sm:py-20 border-b border-slate-200/80 dark:border-indigo-900/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-teal dark:text-teal-300">Full-Stack &amp; AI Architecture</span>
+            <h2 class="mt-1 text-3xl sm:text-4xl font-extrabold text-brand-indigo dark:text-white">Technologies &amp; Tooling</h2>
+          </div>
+
+          <!-- Category Tabs -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter technologies by category">
+            <button type="button" data-tech-cat="all" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm">
+              All
+            </button>
+            <button type="button" data-tech-cat="Backend" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              Backend &amp; Systems
+            </button>
+            <button type="button" data-tech-cat="Frontend" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              Frontend &amp; Web
+            </button>
+            <button type="button" data-tech-cat="AI" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              AI &amp; Agents
+            </button>
+            <button type="button" data-tech-cat="Data" class="tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200">
+              Data &amp; Engineering
+            </button>
+          </div>
+        </div>
+
+        <div id="tech-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT & FOOTER -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl bg-gradient-to-r from-brand-indigo to-brand-royal text-white p-8 sm:p-12 shadow-xl border border-indigo-700/60 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-2xl">
+            <h2 class="text-3xl sm:text-4xl font-extrabold">Let’s build something meaningful.</h2>
+            <p class="mt-3 text-indigo-100 text-base sm:text-lg leading-relaxed">
+              I’m open to leadership and architecture opportunities in <strong>.NET architecture, full-stack engineering, and agentic AI systems</strong>. Connect with me directly on LinkedIn or explore my open-source work on GitHub.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="https://www.linkedin.com/in/sandeepmiriyala" target="_blank" rel="noopener noreferrer"
+              class="px-6 py-3.5 rounded-xl font-extrabold text-sm sm:text-base bg-brand-gold hover:bg-amber-400 text-brand-indigo shadow-md transition-all">
+              Connect on LinkedIn
+            </a>
+            <a href="https://github.com/sandeep-miriyala" target="_blank" rel="noopener noreferrer"
+              class="px-6 py-3.5 rounded-xl font-extrabold text-sm sm:text-base bg-white/10 hover:bg-white/20 text-white border border-white/25 transition-all">
+              Follow on GitHub
+            </a>
+          </div>
+        </div>
+
+        <footer class="mt-12 pt-8 border-t border-slate-200/80 dark:border-indigo-900/60 text-center text-xs sm:text-sm text-slate-600 dark:text-indigo-300 space-y-2">
+          <p class="italic font-medium text-slate-800 dark:text-indigo-100">
+            “Build something useful. Share what you learn. Keep improving.”
+          </p>
+          <p>
+            Featured projects are independently developed in my personal time and are not connected to my employer or its clients.
+          </p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification for Copy-to-Clipboard -->
+  <div id="toast" role="status" aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 px-4 py-2.5 rounded-xl bg-brand-indigo text-white dark:bg-brand-gold dark:text-brand-indigo font-bold text-xs sm:text-sm shadow-xl border border-brand-gold/40">
+    Copied command to clipboard!
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATA DEFINITIONS (Verified from Sandeep Miriyala's Repositories)
+    // =========================================================================
+    const YUKTAI_PACKAGES = [
+      {
+        name: "@yuktishaalaa/yuktai",
+        registry: "npm",
+        cmd: "npm i @yuktishaalaa/yuktai",
+        desc: "Core toolkit: Rust/WASM data grid (1M rows <1s), WCAG copilot, page tools, 163 icons, and 80+ UI components."
+      },
+      {
+        name: "@yuktishaalaa/assistant",
+        registry: "npm",
+        cmd: "npm i @yuktishaalaa/assistant",
+        desc: "Drop-in accessibility widget and \"Ask this page\" AI assistant for any website."
+      },
+      {
+        name: "@yuktishaalaa/a11y",
+        registry: "npm",
+        cmd: "npm i @yuktishaalaa/a11y",
+        desc: "Standalone WCAG 2.2 accessibility engine (contrast, dyslexia font, colour-blind filters, automated audit)."
+      },
+      {
+        name: "@yuktishaalaa/ask-page",
+        registry: "npm",
+        cmd: "npm i @yuktishaalaa/ask-page",
+        desc: "Local-first \"Ask this page\" side panel powered by privacy-first on-device browser AI."
+      },
+      {
+        name: "create-yuktai",
+        registry: "npm",
+        cmd: "npm create yuktai@latest",
+        desc: "CLI scaffolder to bootstrap Next.js + Rust + Python accessible applications in one command."
+      },
+      {
+        name: "yuktai",
+        registry: "npm",
+        cmd: "npx yuktai init",
+        desc: "Developer CLI for running dev servers, testing browser agents, and scaffolding pages/APIs."
+      },
+      {
+        name: "@yuktishaalaa/shubhalekha",
+        registry: "npm",
+        cmd: "npm i @yuktishaalaa/shubhalekha",
+        desc: "Digital invitation pages for 15 Indian celebrations across 22 Indian languages."
+      },
+      {
+        name: "yuktai[setu]",
+        registry: "PyPI",
+        cmd: 'pip install "yuktai[setu]"',
+        desc: "Offline, zero-server Setu bridge for Django, Flask, FastAPI, and Streamlit applications."
+      },
+      {
+        name: "yuktai",
+        registry: "crates.io",
+        cmd: "cargo add yuktai",
+        desc: "Core Rust engines for Telugu-aware search/collation and the 10-lakh (1M) row data grid."
+      }
+    ];
+
+    const TECH_STACK = [
+      { name: "C# / .NET", cat: "Backend" },
+      { name: "ASP.NET Web API", cat: "Backend" },
+      { name: "Python (FastAPI, Django, Flask)", cat: "Backend" },
+      { name: "Rust", cat: "Backend" },
+      { name: "React", cat: "Frontend" },
+      { name: "Next.js", cat: "Frontend" },
+      { name: "TypeScript", cat: "Frontend" },
+      { name: "JavaScript", cat: "Frontend" },
+      { name: "WebAssembly (WASM)", cat: "Frontend" },
+      { name: "Progressive Web Apps (PWA)", cat: "Frontend" },
+      { name: "WCAG 2.2 Accessibility", cat: "Frontend" },
+      { name: "RAG Architectures", cat: "AI" },
+      { name: "LangGraph", cat: "AI" },
+      { name: "LangChain", cat: "AI" },
+      { name: "MCP (Model Context Protocol)", cat: "AI" },
+      { name: "WebMCP", cat: "AI" },
+      { name: "Chrome Built-in AI", cat: "AI" },
+      { name: "Groq Inference", cat: "AI" },
+      { name: "PostgreSQL & pgvector", cat: "Data" },
+      { name: "SQL Server", cat: "Data" },
+      { name: "Redis", cat: "Data" },
+      { name: "Azure DevOps & CI/CD", cat: "Data" },
+      { name: "GitHub Actions", cat: "Data" },
+      { name: "xUnit & Playwright", cat: "Data" }
+    ];
+
+    // Fallback GitHub stats matching Sandeep's real README & stats.json
+    let githubStats = {
+      since: 2013,
+      updated: "2026",
+      years: [
+        { year: 2026, commits: 979, prs: 6, issues: 0, all: 998 },
+        { year: 2025, commits: 698, prs: 0, issues: 0, all: 704 },
+        { year: 2017, commits: 0, prs: 0, issues: 0, all: 1 },
+        { year: 2014, commits: 2, prs: 0, issues: 0, all: 3 },
+        { year: 2013, commits: 0, prs: 0, issues: 0, all: 1 }
+      ]
+    };
+
+    const SAMPLE_GRID_ROWS = [
+      { lang: "Telugu (తెలుగు)", text: "పద్యాలవాల — తెలుగు సాహిత్యం", rows: "1,000,000" },
+      { lang: "Hindi (हिन्दी)", text: "भारतीय भाषा प्रौद्योगिकी", rows: "850,000" },
+      { lang: "Tamil (தமிழ்)", text: "அணுகக்கூடிய இணையம்", rows: "720,000" },
+      { lang: "Kannada (ಕನ್ನಡ)", text: "ಸ್ಥಳೀಯ ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ", rows: "640,000" },
+      { lang: "English (WCAG)", text: "Local-First WebMCP Grid", rows: "1,000,000" }
+    ];
+
+    // =========================================================================
+    // 2. THEME & WCAG 2.2 ACCESSIBILITY CONTROLS
+    // =========================================================================
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById("theme-toggle");
+
+    // Initialize theme from localStorage or system preference
+    const savedTheme = localStorage.getItem("sm-theme");
+    if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+      htmlEl.classList.add("dark");
+    }
+
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = htmlEl.classList.toggle("dark");
+      localStorage.setItem("sm-theme", isDark ? "dark" : "light");
+    });
+
+    // Accessibility Drawer Toggle
+    const a11yToggleBtn = document.getElementById("a11y-toggle-btn");
+    const a11yDrawer = document.getElementById("a11y-drawer");
+    a11yToggleBtn.addEventListener("click", () => {
+      const expanded = a11yToggleBtn.getAttribute("aria-expanded") === "true";
+      a11yToggleBtn.setAttribute("aria-expanded", String(!expanded));
+      a11yDrawer.classList.toggle("hidden");
+    });
+
+    // Font Scaling Buttons
+    document.querySelectorAll(".font-scale-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const scale = btn.dataset.fontScale;
+        htmlEl.style.setProperty("--base-font-scale", scale);
+        document.querySelectorAll(".font-scale-btn").forEach(b => {
+          b.className = "font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-white dark:bg-indigo-900/80 border border-slate-300 dark:border-indigo-700";
+        });
+        btn.className = "font-scale-btn px-2.5 py-1.5 rounded-lg font-semibold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo";
+      });
+    });
+
+    // High Contrast, Readable Spacing, Reduce Motion toggles
+    function setupToggleButton(btnId, className) {
+      const btn = document.getElementById(btnId);
+      btn.addEventListener("click", () => {
+        const active = htmlEl.classList.toggle(className);
+        btn.setAttribute("aria-pressed", String(active));
+        if (active) {
+          btn.classList.add("ring-2", "ring-brand-gold");
+        } else {
+          btn.classList.remove("ring-2", "ring-brand-gold");
+        }
+      });
+    }
+    setupToggleButton("toggle-contrast", "high-contrast");
+    setupToggleButton("toggle-dyslexia", "dyslexia-spacing");
+    setupToggleButton("toggle-motion", "reduce-motion");
+
+    // =========================================================================
+    // 3. BILINGUAL ENGLISH / TELUGU HERO TOGGLE
+    // =========================================================================
+    const heroName = document.getElementById("hero-name");
+    const langSwapBtn = document.getElementById("lang-swap-btn");
+    const langSwapLabel = document.getElementById("lang-swap-label");
+
+    langSwapBtn.addEventListener("click", () => {
+      const isTelugu = langSwapBtn.getAttribute("aria-pressed") !== "true";
+      langSwapBtn.setAttribute("aria-pressed", String(isTelugu));
+      if (isTelugu) {
+        heroName.textContent = "సందీప్ మిరియాల";
+        heroName.lang = "te";
+        heroName.classList.add("font-telugu");
+        langSwapLabel.textContent = "Show name in English";
+      } else {
+        heroName.textContent = "Sandeep Miriyala";
+        heroName.lang = "en";
+        heroName.classList.remove("font-telugu");
+        langSwapLabel.textContent = "Show name in Telugu";
+      }
+    });
+
+    // =========================================================================
+    // 4. INTERACTIVE MINI-GRID DEMO (YuktAI Concept)
+    // =========================================================================
+    let sortAsc = true;
+    const gridBody = document.getElementById("mini-grid-body");
+    const gridSearch = document.getElementById("grid-search");
+    const gridSortBtn = document.getElementById("grid-sort-btn");
+    const gridBenchBadge = document.getElementById("grid-bench-badge");
+
+    function renderMiniGrid() {
+      const t0 = performance.now();
+      const q = gridSearch.value.trim().toLowerCase();
+      const filtered = SAMPLE_GRID_ROWS
+        .filter(r => r.lang.toLowerCase().includes(q) || r.text.toLowerCase().includes(q))
+        .sort((a, b) => sortAsc ? a.lang.localeCompare(b.lang) : b.lang.localeCompare(a.lang));
+
+      gridBody.replaceChildren();
+      if (filtered.length === 0) {
+        const tr = document.createElement("tr");
+        const td = document.createElement("td");
+        td.colSpan = 3;
+        td.className = "py-3 px-3 text-center text-indigo-300";
+        td.textContent = "No matching rows";
+        tr.appendChild(td);
+        gridBody.appendChild(tr);
+      } else {
+        filtered.forEach(item => {
+          const tr = document.createElement("tr");
+          tr.className = "hover:bg-white/5";
+
+          const tdLang = document.createElement("td");
+          tdLang.className = "py-2 px-3 font-semibold text-amber-200";
+          tdLang.textContent = item.lang;
+
+          const tdText = document.createElement("td");
+          tdText.className = "py-2 px-3";
+          tdText.textContent = item.text;
+
+          const tdRows = document.createElement("td");
+          tdRows.className = "py-2 px-3 text-right font-mono text-emerald-300";
+          tdRows.textContent = item.rows;
+
+          tr.append(tdLang, tdText, tdRows);
+          gridBody.appendChild(tr);
+        });
+      }
+      const elapsed = Math.max(0.05, performance.now() - t0).toFixed(2);
+      gridBenchBadge.textContent = `Sorted in ${elapsed} ms`;
+    }
+
+    gridSearch.addEventListener("input", renderMiniGrid);
+    gridSortBtn.addEventListener("click", () => {
+      sortAsc = !sortAsc;
+      renderMiniGrid();
+    });
+    renderMiniGrid();
+
+    // =========================================================================
+    // 5. YUKTAI 9-PACKAGE EXPLORER + CLIPBOARD COPY
+    // =========================================================================
+    let activeRegistry = "all";
+    const packagesGrid = document.getElementById("packages-grid");
+    const pkgSearch = document.getElementById("pkg-search");
+    const toastEl = document.getElementById("toast");
+    let toastTimeout;
+
+    function copyTextToClipboard(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "absolute";
+      textarea.style.left = "-9999px";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        toastEl.textContent = `Copied: ${text}`;
+        toastEl.classList.remove("opacity-0", "translate-y-2");
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.add("opacity-0", "translate-y-2");
+        }, 2200);
+      } catch (err) {
+        console.error("Copy failed", err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function renderPackages() {
+      const q = pkgSearch.value.trim().toLowerCase();
+      const list = YUKTAI_PACKAGES.filter(p => {
+        const matchesReg = activeRegistry === "all" || p.registry === activeRegistry;
+        const matchesQuery = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cmd.toLowerCase().includes(q);
+        return matchesReg && matchesQuery;
+      });
+
+      packagesGrid.replaceChildren();
+      list.forEach(pkg => {
+        const card = document.createElement("div");
+        card.className = "glass-card rounded-2xl p-5 bg-white/90 dark:bg-[#17143a]/80 border border-slate-200 dark:border-indigo-800/80 shadow-sm flex flex-col justify-between";
+
+        const top = document.createElement("div");
+        const header = document.createElement("div");
+        header.className = "flex items-center justify-between gap-2 mb-2";
+
+        const title = document.createElement("h3");
+        title.className = "font-mono font-bold text-sm text-brand-indigo dark:text-white break-all";
+        title.textContent = pkg.name;
+
+        const badge = document.createElement("span");
+        const badgeColors = pkg.registry === "npm"
+          ? "bg-rose-100 text-rose-900 dark:bg-rose-950 dark:text-rose-300"
+          : pkg.registry === "PyPI"
+          ? "bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-300"
+          : "bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300";
+        badge.className = `shrink-0 px-2 py-0.5 rounded-md text-xs font-bold ${badgeColors}`;
+        badge.textContent = pkg.registry;
+
+        header.append(title, badge);
+
+        const desc = document.createElement("p");
+        desc.className = "text-xs sm:text-sm text-slate-600 dark:text-indigo-200 text-muted-adaptive leading-relaxed";
+        desc.textContent = pkg.desc;
+
+        top.append(header, desc);
+
+        const copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "mt-4 w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 dark:bg-black/35 dark:hover:bg-black/55 border border-slate-200 dark:border-indigo-800/80 font-mono text-xs text-slate-800 dark:text-amber-300 transition-colors text-left";
+        copyBtn.setAttribute("aria-label", `Copy install command ${pkg.cmd}`);
+
+        const cmdSpan = document.createElement("span");
+        cmdSpan.className = "truncate";
+        cmdSpan.textContent = `$ ${pkg.cmd}`;
+
+        const iconSpan = document.createElement("span");
+        iconSpan.className = "shrink-0 text-[11px] font-sans font-bold uppercase tracking-wider text-brand-royal dark:text-indigo-300";
+        iconSpan.textContent = "Copy";
+
+        copyBtn.append(cmdSpan, iconSpan);
+        copyBtn.addEventListener("click", () => copyTextToClipboard(pkg.cmd));
+
+        card.append(top, copyBtn);
+        packagesGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".pkg-filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeRegistry = btn.dataset.registry;
+        document.querySelectorAll(".pkg-filter-btn").forEach(b => {
+          b.className = "pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200";
+        });
+        btn.className = "pkg-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm";
+        renderPackages();
+      });
+    });
+    pkgSearch.addEventListener("input", renderPackages);
+    renderPackages();
+
+    // =========================================================================
+    // 6. GITHUB ACTIVITY CHART (With Live stats.json Fetch Fallback)
+    // =========================================================================
+    let activeMetric = "commits";
+    const githubBarsContainer = document.getElementById("github-bars");
+
+    function renderGithubChart() {
+      const rows = githubStats.years || [];
+      const peak = Math.max(1, ...rows.map(r => Number(r[activeMetric]) || 0));
+
+      const totalCommits = rows.reduce((acc, r) => acc + (Number(r.commits) || 0), 0);
+      const totalPrs = rows.reduce((acc, r) => acc + (Number(r.prs) || 0), 0);
+      const totalAll = rows.reduce((acc, r) => acc + (Number(r.all) || 0), 0);
+
+      document.getElementById("hero-commit-count").textContent = totalCommits.toLocaleString();
+      document.getElementById("stat-total-commits").textContent = totalCommits.toLocaleString();
+      document.getElementById("stat-total-prs").textContent = totalPrs.toLocaleString();
+      document.getElementById("stat-total-all").textContent = totalAll.toLocaleString();
+
+      githubBarsContainer.replaceChildren();
+      rows.forEach(row => {
+        const val = Number(row[activeMetric]) || 0;
+        const pct = val > 0 ? Math.max(1.5, (val / peak) * 100) : 0.6;
+
+        const item = document.createElement("div");
+        item.className = "grid grid-cols-[3.5rem_1fr_6.5rem] sm:grid-cols-[4rem_1fr_8rem] items-center gap-3 sm:gap-4";
+        item.setAttribute("role", "listitem");
+
+        const yearLabel = document.createElement("span");
+        yearLabel.className = "font-mono font-bold text-sm sm:text-base text-indigo-200";
+        yearLabel.textContent = String(row.year);
+
+        const track = document.createElement("div");
+        track.className = "h-6 rounded-lg bg-[#231f52] overflow-hidden p-0.5";
+
+        const fill = document.createElement("div");
+        fill.className = `h-full rounded-md transition-all duration-500 ${val > 0 ? "bg-brand-gold" : "bg-indigo-700/60"}`;
+        fill.style.width = `${pct.toFixed(1)}%`;
+        track.appendChild(fill);
+
+        const countLabel = document.createElement("span");
+        countLabel.className = "font-mono text-xs sm:text-sm font-bold text-right text-white";
+        const suffix = activeMetric === "commits" ? "commits" : "contrib";
+        countLabel.textContent = `${val.toLocaleString()} ${suffix}`;
+
+        item.append(yearLabel, track, countLabel);
+        githubBarsContainer.appendChild(item);
+      });
+    }
+
+    document.querySelectorAll(".metric-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeMetric = btn.dataset.metric;
+        document.querySelectorAll(".metric-btn").forEach(b => {
+          b.className = "metric-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-700 dark:text-indigo-200";
+        });
+        btn.className = "metric-btn px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-white dark:bg-brand-gold text-brand-indigo shadow-sm";
+        renderGithubChart();
+      });
+    });
+
+    // Attempt live fetch of stats.json when hosted on GitHub Pages / static host
+    fetch("stats.json")
+      .then(res => (res.ok ? res.json() : Promise.reject()))
+      .then(data => {
+        if (data && Array.isArray(data.years) && data.years.length > 0) {
+          githubStats = {
+            since: data.since || githubStats.since,
+            updated: data.updated || githubStats.updated,
+            years: data.years.map((y, idx) => ({
+              year: y.year,
+              commits: y.commits ?? 0,
+              prs: y.prs ?? (githubStats.years[idx]?.prs || 0),
+              issues: y.issues ?? (githubStats.years[idx]?.issues || 0),
+              all: y.all ?? y.commits ?? 0
+            }))
+          };
+          renderGithubChart();
+        }
+      })
+      .catch(() => {
+        // Uses verified built-in fallback data smoothly
+      });
+
+    renderGithubChart();
+
+    // =========================================================================
+    // 7. FILTERABLE TECH STACK MATRIX
+    // =========================================================================
+    let activeTechCat = "all";
+    const techGrid = document.getElementById("tech-grid");
+
+    function renderTechStack() {
+      const filtered = TECH_STACK.filter(t => activeTechCat === "all" || t.cat === activeTechCat);
+      techGrid.replaceChildren();
+      filtered.forEach(tech => {
+        const card = document.createElement("div");
+        card.className = "glass-card rounded-xl px-4 py-3 bg-white/85 dark:bg-[#17143a]/75 border border-slate-200 dark:border-indigo-800/80 flex items-center justify-between gap-2 shadow-sm";
+
+        const name = document.createElement("span");
+        name.className = "font-bold text-xs sm:text-sm text-slate-800 dark:text-indigo-50";
+        name.textContent = tech.name;
+
+        const tag = document.createElement("span");
+        tag.className = "text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-slate-100 dark:bg-indigo-900/70 text-slate-500 dark:text-indigo-300 shrink-0";
+        tag.textContent = tech.cat;
+
+        card.append(name, tag);
+        techGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".tech-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeTechCat = btn.dataset.techCat;
+        document.querySelectorAll(".tech-tab-btn").forEach(b => {
+          b.className = "tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white dark:bg-indigo-950/70 border border-slate-300 dark:border-indigo-800 text-slate-700 dark:text-indigo-200";
+        });
+        btn.className = "tech-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-brand-royal text-white dark:bg-brand-gold dark:text-brand-indigo shadow-sm";
+        renderTechStack();
+      });
+    });
+
+    renderTechStack();
+  </script>
 </body>
 </html>
