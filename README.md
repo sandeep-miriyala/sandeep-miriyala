@@ -8,6 +8,7 @@ I build practical software that brings together **AI, accessibility, and Indian 
 With 13+ years in engineering, I turn real-world problems into working products.
 
 [![Website](https://img.shields.io/badge/Visit-My%20website-3B2E8C?style=for-the-badge)](https://sandeep-miriyala.github.io/sandeep-miriyala/)
+[![AksharaTantra](https://img.shields.io/badge/Explore-AksharaTantra-D97706?style=for-the-badge)](https://aksharatantra.miriyala.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepmiriyala)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala)
 [![Repositories](https://img.shields.io/badge/Explore-Repositories-2F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala?tab=repositories)
@@ -71,10 +72,18 @@ Searches job platforms and hiring posts four times a day, scores roles against y
 
 ---
 
+### 3. [AksharaTantra](https://aksharatantra.miriyala.in/) — Indian Language Technology & Tools
+**A dedicated platform for Indian language computing, scripts, and digital tools.**
+
+[![Visit AksharaTantra](https://img.shields.io/badge/Visit%20AksharaTantra-D97706?style=flat-square)](https://aksharatantra.miriyala.in/)
+
+---
+
 ## 🧩 More projects & contributions
 
 | Project | What it does |
 | --- | --- |
+| [**AksharaTantra**](https://aksharatantra.miriyala.in/) | Indian language technology platform and script utilities |
 | [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free browser-based AI tools for Indian languages, including OCR, speech, and document analysis |
 | [**పద్యాలవాల (Padyalavala)**](https://github.com/sandeep-miriyala/yuktai) | Telugu poetry web app featuring Rust-powered search, Telugu Grid AI Assistant, audio playback, and sharing |
 | [**XERJ Corpus Hub**](https://hub.xerj.org/contributors/sandeepmiriyala03) | Open Indic language dataset contributions |
@@ -96,13 +105,12 @@ Searches job platforms and hiring posts four times a day, scores roles against y
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
 
-**1678** commits in total
+**1676** commits in total
 
 | Year | Commits | Pull requests | Issues | All contributions |
 | --- | ---: | ---: | ---: | ---: |
-| 2026 | 978 | 6 | 0 | 997 |
+| 2026 | 976 | 6 | 0 | 994 |
 | 2025 | 698 | 0 | 0 | 704 |
-| 2017 | 0 | 0 | 0 | 1 |
 | 2014 | 2 | 0 | 0 | 3 |
 | 2013 | 0 | 0 | 0 | 1 |
 <!--STATS:END-->
