@@ -69,16 +69,6 @@ I also contribute to [XERJ Corpus Hub](https://hub.xerj.org/contributors/sandeep
 
 ---
 
-## 📊 GitHub activity
-
-<div align="center">
-
-[![GitHub contribution streak](https://streak-stats.demolab.com?user=sandeep-miriyala&hide_border=true&theme=github-dark-blue)](https://github.com/sandeep-miriyala)
-
-</div>
-
----
-
 ## 🤝 Let’s connect
 
 I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
