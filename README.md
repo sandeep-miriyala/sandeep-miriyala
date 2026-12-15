@@ -120,7 +120,7 @@ A platform for Indian-language computing: script utilities, orthography tools an
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
 
-**1,685** commits · **1,713** total contributions across active years · [View Live Portfolio](https://sites.google.com/view/sandeepmiriyala)
+**1,687** commits · **1,715** total contributions across active years · [View Live Portfolio](https://sites.google.com/view/sandeepmiriyala)
 
 <details>
 <summary><b>📅 View year-by-year breakdown</b></summary>
@@ -128,7 +128,7 @@ A platform for Indian-language computing: script utilities, orthography tools an
 
 | Year | Commits | Pull requests | Issues | All contributions |
 | :--- | ---: | ---: | ---: | ---: |
-| **2026** | 985 | 6 | 0 | 1,004 |
+| **2026** | 987 | 6 | 0 | 1,006 |
 | **2025** | 698 | 0 | 0 | 704 |
 | **2017** | 0 | 0 | 0 | 1 |
 | **2014** | 2 | 0 | 0 | 3 |
