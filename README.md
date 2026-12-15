@@ -1,109 +1,121 @@
 <div align="center">
 
-# Sandeep Miriyala 👋
+<a href="https://sandeep-miriyala.github.io/sandeep-miriyala/"><img src="assets/banner.svg" alt="Sandeep Miriyala (సందీప్ మిరియాల): Technical Lead, .NET and agentic AI, accessibility and Indian languages" width="100%"></a>
 
-### Technical Lead · Full-Stack Architect · Agentic AI Builder
+**Technical Lead building .NET platforms and agentic AI that everyone can use, in every Indian language.**<br>
+13+ years in enterprise software · Technical Lead since 2021 · Generative AI certified, IIT Patna (2026)
 
-Engineering practical software at the intersection of **Agentic AI, WCAG 2.2 Accessibility, and Indian Languages**.<br>
-13+ years turning complex enterprise and open-source problems into fast, accessible products.
-
-[![Website](https://img.shields.io/badge/Portfolio-miriyala.in-3B2E8C?style=for-the-badge)](https://sandeep-miriyala.github.io/sandeep-miriyala/)
-[![AksharaTantra](https://img.shields.io/badge/Platform-AksharaTantra-D97706?style=for-the-badge)](https://aksharatantra.miriyala.in/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000633?style=for-the-badge)](https://sandeep-miriyala.github.io/sandeep-miriyala/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepmiriyala)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeep-miriyala)
+[![YuktAI](https://img.shields.io/badge/YuktAI-Docs_%26_demos-0053ED?style=for-the-badge)](https://sandeep-miriyala.github.io/yuktai/)
+[![AksharaTantra](https://img.shields.io/badge/AksharaTantra-Visit-B26B00?style=for-the-badge)](https://aksharatantra.miriyala.in/)
+
+🟢 **Open to .NET architecture and AI engineering roles**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-- **Enterprise Engineering (13+ Yrs):** Architected distributed systems, APIs, and mission-critical software across banking, healthcare, telecom, insurance, and shipping.
-- **Technical Leadership:** Leading engineering teams since 2021 across **.NET**, **React/Next.js**, **TypeScript**, **Python**, **Rust (WASM)**, and **PostgreSQL**.
-- **Agentic & Local-First AI:** Building production workflows with **RAG, LangGraph, MCP, WebMCP**, and privacy-first on-device browser AI. Certified in **Generative AI from IIT Patna (2026)**.
-- **Inclusive Tech Advocate:** Dedicated to **WCAG 2.2** web accessibility and advancing **Telugu & Indic language** computing.
+- **Enterprise engineering (13+ years):** distributed systems, APIs and business-critical software across **banking, healthcare, telecom, insurance and shipping**.
+- **Technical leadership:** leading engineering teams since 2021 across **.NET**, **React/Next.js**, **TypeScript**, **Python**, **Rust (WASM)** and **PostgreSQL**.
+- **Agentic and local-first AI:** **RAG, LangChain, LangGraph, MCP and WebMCP**, plus privacy-first on-device browser AI. Certified in **Generative AI, IIT Patna (2026)**.
+- **Inclusive technology:** **WCAG 2.2** accessibility and **Telugu and Indian-language** computing.
 
 ---
 
-## 🚀 Featured Projects
+## Featured work
 
-### 1. [YuktAI](https://github.com/sandeep-miriyala/yuktai) — Local-First Accessible Web & AI Toolkit
-> *Web apps everyone can use, in 22 Indian languages — running entirely in the browser.*
+<table>
+<tr>
+<td width="64" valign="top"><img src="assets/icons/yuktai.svg" width="56" height="56" alt="YuktAI logo"></td>
+<td>
 
-An open-source ecosystem for Next.js, React, and vanilla web apps (`npm create yuktai@latest`). Combines a **Rust/WebAssembly data grid capable of sorting 10 lakh (1M) rows in under a second**, a standalone WCAG 2.2 accessibility engine, Telugu/Indic voice & collation support, 80+ MUI-compatible UI components, and WebMCP integration for browser agents.
+### [YuktAI](https://github.com/sandeep-miriyala/yuktai): accessible, local-first web and AI toolkit
+Web apps everyone can use, in **22 Indian languages**, running entirely in the browser. Works with Next.js, React, plain HTML and jQuery: `npm create yuktai@latest`
 
-**Stack:** `Rust` · `WebAssembly` · `Next.js` · `React` · `TypeScript` · `WebMCP` · `Python`
+- ⚡ **Rust/WebAssembly data grid** that sorts **10 lakh (1M) rows in under a second**
+- ♿ Built-in **WCAG 2.2** accessibility controls and audit
+- 🔤 **Telugu and Indic** voice, search and collation
+- 🤖 **80+ UI components**, **163 icons** and **WebMCP** for browser AI agents
 
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeep-miriyala/yuktai)
-[![Live Docs](https://img.shields.io/badge/Docs_%26_Demos-0F766E?style=flat-square)](https://sandeep-miriyala.github.io/yuktai/)
+**Stack:** `Rust` `WebAssembly` `Next.js` `React` `TypeScript` `WebMCP` `Python`
+
+[![Source](https://img.shields.io/badge/Source_code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeep-miriyala/yuktai)
+[![Docs](https://img.shields.io/badge/Docs_%26_demos-0053ED?style=flat-square)](https://sandeep-miriyala.github.io/yuktai/)
 [![npm](https://img.shields.io/npm/v/@yuktishaalaa/yuktai?style=flat-square&label=npm)](https://www.npmjs.com/package/@yuktishaalaa/yuktai)
 [![Stars](https://img.shields.io/github/stars/sandeep-miriyala/yuktai?style=flat-square&label=stars)](https://github.com/sandeep-miriyala/yuktai/stargazers)
 
+</td>
+</tr>
+</table>
+
 <details>
-<summary><b>📦 View the 9-Package YuktAI Ecosystem (npm, PyPI & crates.io)</b></summary>
+<summary><b>📦 The 9 YuktAI packages (npm, PyPI and crates.io)</b></summary>
 <br>
 
-| Package | Registry | Install | Purpose |
+| Package | Registry | Install | What it does |
 | :--- | :--- | :--- | :--- |
-| **`@yuktishaalaa/yuktai`** | npm | `npm i @yuktishaalaa/yuktai` | Core toolkit: Rust/WASM data grid, WCAG copilot, 163 icons & 80+ UI components |
+| **`@yuktishaalaa/yuktai`** | npm | `npm i @yuktishaalaa/yuktai` | Core toolkit: Rust/WASM data grid, WCAG copilot, 163 icons and 80+ UI components |
 | **`@yuktishaalaa/assistant`** | npm | `npm i @yuktishaalaa/assistant` | Drop-in accessibility widget and "Ask this page" AI assistant for any site |
-| **`@yuktishaalaa/a11y`** | npm | `npm i @yuktishaalaa/a11y` | Standalone WCAG 2.2 engine (contrast, dyslexia font, color-blind filters, audit) |
+| **`@yuktishaalaa/a11y`** | npm | `npm i @yuktishaalaa/a11y` | Standalone WCAG 2.2 engine: contrast, dyslexia font, colour-blind filters, audit |
 | **`@yuktishaalaa/ask-page`** | npm | `npm i @yuktishaalaa/ask-page` | Local-first "Ask this page" side panel powered by on-device browser AI |
-| **`create-yuktai`** | npm | `npm create yuktai@latest` | CLI scaffolder to bootstrap Next.js + Rust + Python apps in one command |
-| **`yuktai`** | npm | `npx yuktai init` | Developer CLI for dev servers, testing agents, and scaffolding pages/APIs |
-| **`@yuktishaalaa/shubhalekha`** | npm | `npm i @yuktishaalaa/shubhalekha` | Digital invitation templates for 15 Indian celebrations in 22 languages |
-| **`yuktai[setu]`** | PyPI | `pip install "yuktai[setu]"` | Offline, zero-server Setu bridge for Django, Flask, FastAPI, and Streamlit |
-| **`yuktai`** | crates.io | `cargo add yuktai` | Core Rust engines for Telugu-aware search/collation and the 1M-row data grid |
+| **`create-yuktai`** | npm | `npm create yuktai@latest` | Creates a Next.js + Rust + Python app in one command |
+| **`yuktai`** | npm | `npx yuktai init` | Developer CLI for dev servers, testing agents and scaffolding pages and APIs |
+| **`@yuktishaalaa/shubhalekha`** | npm | `npm i @yuktishaalaa/shubhalekha` | Digital invitations for 15 Indian celebrations in 22 languages |
+| **`yuktai[setu]`** | PyPI | `pip install "yuktai[setu]"` | Offline, zero-server Setu bridge for Django, Flask, FastAPI and Streamlit |
+| **`yuktai`** | crates.io | `cargo add yuktai` | Core Rust engines for Telugu-aware search and collation, and the 1M-row grid |
 
 </details>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 2. [AI Job Finder](https://github.com/sandeep-miriyala/job-finder) — Autonomous Job Discovery Agent
-> *An automated AI pipeline that discovers, scores, and tracks engineering roles 4x daily.*
+### 🔎 [AI Job Finder](https://github.com/sandeep-miriyala/job-finder)
+An agent that searches job sites and recruiters' hiring posts **4 times a day**, scores each role against my skills with Groq, shows skill gaps, drafts cover letters and tracks applications in an installable PWA dashboard.
 
-Runs scheduled discovery via GitHub Actions, evaluates job descriptions against skill matrices using Groq inference, highlights skill gaps, drafts tailored cover letters, and syncs everything to an installable Progressive Web App (PWA) dashboard.
+`Rust` `Groq` `GitHub Actions` `PWA`
 
-**Stack:** `Rust` · `Groq AI` · `GitHub Actions` · `Progressive Web App`
+[Live dashboard](https://sandeep-miriyala.github.io/job-finder/) · [Source](https://github.com/sandeep-miriyala/job-finder)
 
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeep-miriyala/job-finder)
-[![Live App](https://img.shields.io/badge/Live_Dashboard-0F766E?style=flat-square)](https://sandeep-miriyala.github.io/job-finder/)
-[![Stars](https://img.shields.io/github/stars/sandeep-miriyala/job-finder?style=flat-square&label=stars)](https://github.com/sandeep-miriyala/job-finder/stargazers)
-[![Forks](https://img.shields.io/github/forks/sandeep-miriyala/job-finder?style=flat-square&label=forks)](https://github.com/sandeep-miriyala/job-finder/forks)
+</td>
+<td width="50%" valign="top">
 
----
+### 🔤 [AksharaTantra](https://aksharatantra.miriyala.in/)
+A platform for Indian-language computing: script utilities, orthography tools and accessible digital tools that make Indic scripts work properly on the web.
 
-### 3. [AksharaTantra](https://aksharatantra.miriyala.in/) — Indian Language Computing Platform
-> *Dedicated digital tooling, script utilities, and linguistic infrastructure for Indian languages.*
+`Indic scripts` `Orthography` `Accessibility`
 
-A web platform focused on Indic script processing, orthographic tools, and accessible digital utilities designed to make Indian languages first-class citizens on the web.
+[Visit AksharaTantra](https://aksharatantra.miriyala.in/)
 
-[![Visit Platform](https://img.shields.io/badge/Explore_AksharaTantra-D97706?style=flat-square)](https://aksharatantra.miriyala.in/)
+</td>
+</tr>
+</table>
 
----
+### More projects and contributions
 
-## 🧩 Additional Projects & Open-Source Contributions
-
-| Project | Focus & Highlights |
+| Project | What it is |
 | :--- | :--- |
-| [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free browser-based AI suite for Indian languages featuring client-side OCR, speech, and document analysis |
-| [**పద్యాలవాల (Padyalavala)**](https://github.com/sandeep-miriyala/yuktai) | Telugu poetry web app with Rust-powered search, Telugu Grid AI Assistant, and audio playback |
-| [**XERJ Corpus Hub**](https://hub.xerj.org/contributors/sandeepmiriyala03) | Open-source dataset contributions advancing Indic NLP and language tooling |
+| [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free in-browser AI tools for Indian languages: OCR, speech and document analysis |
+| [**పద్యాలవాల (Padyalavala)**](https://github.com/sandeep-miriyala/yuktai) | Telugu poetry app with Rust-powered search, an AI assistant and audio playback |
+| [**XERJ Corpus Hub**](https://hub.xerj.org/contributors/sandeepmiriyala03) | Open dataset contributions for Telugu and Indian-language NLP |
 
 ---
 
-## 🛠️ Tech Stack
+## What I work with
 
-| Domain | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Backend & Systems** | `C#` · `.NET` · `ASP.NET Web API` · `Python` (FastAPI, Django, Flask) · `Rust` |
-| **Frontend & Web** | `React` · `Next.js` · `TypeScript` · `JavaScript` · `WebAssembly` · `PWA` |
-| **AI & Agentic Workflows** | `RAG` · `LangGraph` · `LangChain` · `MCP` · `WebMCP` · `Chrome Built-in AI` · `Groq` |
-| **Data & DevOps** | `SQL Server` · `PostgreSQL` · `Redis` · `pgvector` · `Azure DevOps` · `GitHub Actions` · `WCAG 2.2` |
+| **Back end and systems** | `C#` `.NET` `ASP.NET Web API` `Python` (FastAPI, Django, Flask) `Rust` |
+| **Front end and web** | `React` `Next.js` `TypeScript` `JavaScript` `WebAssembly` `PWA` `WCAG 2.2` |
+| **AI and agents** | `RAG` `LangChain` `LangGraph` `MCP` `WebMCP` `Chrome built-in AI` `Groq` |
+| **Data and delivery** | `PostgreSQL` `pgvector` `SQL Server` `Redis` `Azure DevOps` `GitHub Actions` `xUnit` `Playwright` |
 
 ---
 
-## 📊 GitHub Activity
+## GitHub activity
 
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
@@ -127,14 +139,14 @@ A web platform focused on Indic script processing, orthographic tools, and acces
 
 ---
 
-## 🤝 Let’s Connect
+## Let's connect
 
-I’m open to opportunities in **.NET architecture, full-stack development, and AI engineering**. Reach me on [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala).
+I'm looking for leadership and architecture roles in **.NET, full-stack engineering and agentic AI systems**. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sandeepmiriyala), or see everything on my [portfolio](https://sandeep-miriyala.github.io/sandeep-miriyala/).
 
 <div align="center">
 
 *Build something useful. Share what you learn. Keep improving.*
 
-<sub>Featured projects are independently developed in my personal time and are not connected to my employer or its clients.</sub>
+<sub>All projects here are personal projects, built only in my own free time on my own devices and accounts. They are not related to, created for, or endorsed by my employer or its clients.</sub>
 
 </div>
