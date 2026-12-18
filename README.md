@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://sandeep-miriyala.github.io/sandeep-miriyala/"><img src="assets/banner.svg" alt="Sandeep Miriyala (సందీప్ మిరియాల): Technical Lead, .NET and agentic AI, accessibility and Indian languages" width="100%"></a>
+<a href="https://sandeep-miriyala.github.io/sandeep-miriyala/"><img src="assets/banner.svg" alt="Sandeep Miriyala (సందీప్ మిరియాల · सन्दीप मिरियाल): Technical Lead, .NET and agentic AI, accessibility and Indian languages" width="100%"></a>
 
 **Technical Lead building .NET platforms and agentic AI that everyone can use, in every Indian language.**<br>
 13+ years in enterprise software · Technical Lead since 2021 · Generative AI certified, IIT Patna (2026)
@@ -8,7 +8,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000633?style=for-the-badge)](https://sandeep-miriyala.github.io/sandeep-miriyala/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeepmiriyala)
 [![YuktAI](https://img.shields.io/badge/YuktAI-Docs_%26_demos-0053ED?style=for-the-badge)](https://sandeep-miriyala.github.io/yuktai/)
-[![AksharaTantra](https://img.shields.io/badge/AksharaTantra-Visit-B26B00?style=for-the-badge)](https://aksharatantra.miriyala.in/)
+[![AksharaTantra](https://img.shields.io/badge/AksharaTantra-Visit-8A5300?style=for-the-badge)](https://aksharatantra.miriyala.in/)
 
 🟢 **Open to .NET architecture and AI engineering roles**
 
