@@ -2,12 +2,12 @@
   <rect width="800" height="224" rx="12" fill="#17143a"/>
   <text x="24" y="38" fill="#c9c6ee" font-weight="600">2026</text>
   <rect x="80" y="22" width="550" height="22" rx="4" fill="#231f52"/>
-  <rect x="80" y="22" width="550.0" height="22" rx="4" fill="#f2a900"/>
-  <text x="642.0" y="38" fill="#ffffff" font-size="13">1,512 commits</text>
+  <rect x="80" y="22" width="528.2" height="22" rx="4" fill="#f2a900"/>
+  <text x="620.2" y="38" fill="#ffffff" font-size="13">967 commits</text>
   <text x="24" y="74" fill="#c9c6ee" font-weight="600">2025</text>
   <rect x="80" y="58" width="550" height="22" rx="4" fill="#231f52"/>
-  <rect x="80" y="58" width="386.3" height="22" rx="4" fill="#f2a900"/>
-  <text x="478.3" y="74" fill="#ffffff" font-size="13">1,062 commits</text>
+  <rect x="80" y="58" width="550.0" height="22" rx="4" fill="#f2a900"/>
+  <text x="642.0" y="74" fill="#ffffff" font-size="13">1,007 commits</text>
   <text x="24" y="110" fill="#c9c6ee" font-weight="600">2017</text>
   <rect x="80" y="94" width="550" height="22" rx="4" fill="#231f52"/>
   <rect x="80" y="94" width="3.0" height="22" rx="4" fill="#4c4688"/>
