@@ -71,6 +71,29 @@ Web apps everyone can use, in **22 Indian languages**, running entirely in the b
 
 <table>
 <tr>
+<td colspan="2">
+
+### [telugu-akshara](https://github.com/sandeep-miriyala/telugu-akshara): Telugu-aware text segmentation, published as a Rust crate
+
+Segments Telugu text into orthographic **akshara** units, the way a Telugu reader actually perceives "one letter" — not raw Unicode characters, and not generic UAX #29 grapheme clusters. Telugu is a Brahmic script: a visible letter is often a base consonant plus a dependent vowel sign, and conjuncts ("vattulu") join two or more consonants with a virama. This crate implements those joining rules directly.
+
+- 🧪 **29 unit tests + 2 doc-tests**, verified against real classical poetry — two Potana *Bhagavatam* verses, plus lines from Vemana Satakam, Sumati Satakam and a Bhadrachala Ramadasu kirtana
+- 🔗 Correctly keeps virama-joined conjuncts (including triple- and four-element clusters), vowel signs, anusvara/visarga, and ZWJ-forced joins attached to their base consonant
+- 📦 **Zero dependencies**, published on crates.io, MIT/Apache-2.0
+- 🕸️ Compiles to **WebAssembly** for client-side Telugu text processing in the browser, no server round-trip
+
+**Stack:** `Rust` `WebAssembly`
+
+[![Source](https://img.shields.io/badge/Source_code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeep-miriyala/telugu-akshara)
+[![crates.io](https://img.shields.io/crates/v/telugu-akshara.svg?style=flat-square)](https://crates.io/crates/telugu-akshara)
+[![docs.rs](https://docs.rs/telugu-akshara/badge.svg)](https://docs.rs/telugu-akshara)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔎 [AI Job Finder](https://github.com/sandeep-miriyala/job-finder)
@@ -98,8 +121,9 @@ A platform for Indian-language computing: script utilities, orthography tools an
 
 | Project | What it is |
 | :--- | :--- |
+| [**AksharaChitra**](https://github.com/sandeep-miriyala/AksharaChitra) | Offline poster maker for 8 Indian languages, with on-device OCR |
 | [**AIHACK**](https://github.com/sandeep-miriyala/AIHACK) | Free in-browser AI tools for Indian languages: OCR, speech and document analysis |
-| [**పద్యాలవాల (Padyalavala)**](https://github.com/sandeep-miriyala/yuktai) | Telugu poetry app with Rust-powered search, an AI assistant and audio playback |
+| [**పద్యాలవాల (Padyalavala)**](https://github.com/sandeep-miriyala/padyalavala) | Telugu poetry app with Rust-powered search, an AI assistant and audio playback |
 | [**XERJ Corpus Hub**](https://hub.xerj.org/contributors/sandeepmiriyala03) | Open dataset contributions for Telugu and Indian-language NLP |
 
 ---
@@ -120,7 +144,7 @@ A platform for Indian-language computing: script utilities, orthography tools an
 <!--STATS:START-->
 <img src="dashboard.svg" alt="Commits per year" width="100%">
 
-**1,015** commits · **1,041** total contributions across active years · [View Live Portfolio](https://sites.google.com/view/sandeepmiriyala)
+**1,015** commits · **1,041** total contributions across active years · [View Live Portfolio](https://sandeep-miriyala.github.io/sandeep-miriyala/)
 
 <details>
 <summary><b>📅 View year-by-year breakdown</b></summary>
