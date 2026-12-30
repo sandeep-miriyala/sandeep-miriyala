@@ -1,20 +1,20 @@
 {
   "portfolio": "https://sites.google.com/view/sandeepmiriyala",
   "since": 2013,
-  "totalCommits": 1029,
-  "totalContributions": 1056,
-  "updated": "29 December 2026",
+  "totalCommits": 1032,
+  "totalContributions": 2590,
+  "updated": "30 December 2026",
   "user": "sandeep-miriyala",
   "years": [
     {
-      "all": 403,
-      "commits": 384,
+      "all": 1516,
+      "commits": 387,
       "issues": 0,
       "prs": 6,
       "year": 2026
     },
     {
-      "all": 648,
+      "all": 1069,
       "commits": 643,
       "issues": 0,
       "prs": 0,
